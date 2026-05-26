@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.ModuleOptimizeSchedulingMapper">
+    
+    <resultMap type="ModuleOptimizeScheduling" id="ModuleOptimizeSchedulingResult">
+        <result property="id"    column="id"    />
+        <result property="time"    column="time"    />
+        <result property="load"    column="load"    />
+        <result property="grid"    column="grid"    />
+        <result property="wind"    column="wind"    />
+        <result property="pv"    column="pv"    />
+        <result property="battery"    column="battery"    />
+    </resultMap>
+
+    <sql id="selectModuleOptimizeSchedulingVo">
+        select id, `time`, `load`, grid, wind, pv, battery from module_optimize_scheduling
+    </sql>
+
+    <select id="selectModuleOptimizeSchedulingList" parameterType="ModuleOptimizeScheduling" resultMap="ModuleOptimizeSchedulingResult">
+        <include refid="selectModuleOptimizeSchedulingVo"/>
+        <where>  
+            <if test="time != null "> and `time` = #{time}</if>
+            <if test="load != null "> and `load` = #{load}</if>
+            <if test="grid != null "> and grid = #{grid}</if>
+            <if test="wind != null "> and wind = #{wind}</if>
+            <if test="pv != null "> and pv = #{pv}</if>
+            <if test="battery != null "> and battery = #{battery}</if>
+        </where>
+    </select>
+    
+    <select id="selectModuleOptimizeSchedulingById" parameterType="Integer" resultMap="ModuleOptimizeSchedulingResult">
+        <include refid="selectModuleOptimizeSchedulingVo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertModuleOptimizeScheduling" parameterType="ModuleOptimizeScheduling" useGeneratedKeys="true" keyProperty="id">
+        insert into module_optimize_scheduling
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="time != null">`time`,</if>
+            <if test="load != null">`load`,</if>
+            <if test="grid != null">grid,</if>
+            <if test="wind != null">wind,</if>
+            <if test="pv != null">pv,</if>
+            <if test="battery != null">battery,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="time != null">#{time},</if>
+            <if test="load != null">#{load},</if>
+            <if test="grid != null">#{grid},</if>
+            <if test="wind != null">#{wind},</if>
+            <if test="pv != null">#{pv},</if>
+            <if test="battery != null">#{battery},</if>
+         </trim>
+    </insert>
+
+    <update id="updateModuleOptimizeScheduling" parameterType="ModuleOptimizeScheduling">
+        update module_optimize_scheduling
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="time != null">`time` = #{time},</if>
+            <if test="load != null">`load` = #{load},</if>
+            <if test="grid != null">grid = #{grid},</if>
+            <if test="wind != null">wind = #{wind},</if>
+            <if test="pv != null">pv = #{pv},</if>
+            <if test="battery != null">battery = #{battery},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteModuleOptimizeSchedulingById" parameterType="Integer">
+        delete from module_optimize_scheduling where id = #{id}
+    </delete>
+
+    <delete id="deleteModuleOptimizeSchedulingByIds" parameterType="String">
+        delete from module_optimize_scheduling where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

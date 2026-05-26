@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.SysReliMapper">
+    
+    <resultMap type="SysReli" id="SysReliResult">
+        <result property="WS10"    column="WS10"    />
+        <result property="DIR10"    column="DIR10"    />
+        <result property="WS30"    column="WS30"    />
+        <result property="DIR30"    column="DIR30"    />
+        <result property="WS50"    column="WS50"    />
+        <result property="DIR50"    column="DIR50"    />
+        <result property="WS70"    column="WS70"    />
+        <result property="DIR70"    column="DIR70"    />
+        <result property="WSHUB"    column="WSHUB"    />
+        <result property="DIRHUB"    column="DIRHUB"    />
+        <result property="TEMP"    column="TEMP"    />
+        <result property="PRESSURE"    column="PRESSURE"    />
+        <result property="RH"    column="RH"    />
+        <result property="POWER"    column="POWER"    />
+    </resultMap>
+
+    <sql id="selectSysReliVo">
+        select WS10, DIR10, WS30, DIR30, WS50, DIR50, WS70, DIR70, WSHUB, DIRHUB, TEMP, PRESSURE, RH, POWER from sys_reli
+    </sql>
+
+    <select id="selectSysReliList" parameterType="SysReli" resultMap="SysReliResult">
+        <include refid="selectSysReliVo"/>
+        <where>  
+            <if test="WS10 != null  and WS10 != ''"> and WS10 = #{WS10}</if>
+            <if test="DIR10 != null  and DIR10 != ''"> and DIR10 = #{DIR10}</if>
+            <if test="WS30 != null  and WS30 != ''"> and WS30 = #{WS30}</if>
+            <if test="DIR30 != null  and DIR30 != ''"> and DIR30 = #{DIR30}</if>
+            <if test="WS50 != null  and WS50 != ''"> and WS50 = #{WS50}</if>
+            <if test="DIR50 != null  and DIR50 != ''"> and DIR50 = #{DIR50}</if>
+            <if test="WS70 != null  and WS70 != ''"> and WS70 = #{WS70}</if>
+            <if test="DIR70 != null  and DIR70 != ''"> and DIR70 = #{DIR70}</if>
+            <if test="WSHUB != null  and WSHUB != ''"> and WSHUB = #{WSHUB}</if>
+            <if test="DIRHUB != null  and DIRHUB != ''"> and DIRHUB = #{DIRHUB}</if>
+            <if test="TEMP != null  and TEMP != ''"> and TEMP = #{TEMP}</if>
+            <if test="PRESSURE != null  and PRESSURE != ''"> and PRESSURE = #{PRESSURE}</if>
+            <if test="RH != null  and RH != ''"> and RH = #{RH}</if>
+            <if test="POWER != null  and POWER != ''"> and POWER = #{POWER}</if>
+        </where>
+    </select>
+    
+    <select id="selectSysReliByWS10" parameterType="String" resultMap="SysReliResult">
+        <include refid="selectSysReliVo"/>
+        where WS10 = #{WS10}
+    </select>
+
+    <insert id="insertSysReli" parameterType="SysReli">
+        insert into sys_reli
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="WS10 != null">WS10,</if>
+            <if test="DIR10 != null">DIR10,</if>
+            <if test="WS30 != null">WS30,</if>
+            <if test="DIR30 != null">DIR30,</if>
+            <if test="WS50 != null">WS50,</if>
+            <if test="DIR50 != null">DIR50,</if>
+            <if test="WS70 != null">WS70,</if>
+            <if test="DIR70 != null">DIR70,</if>
+            <if test="WSHUB != null">WSHUB,</if>
+            <if test="DIRHUB != null">DIRHUB,</if>
+            <if test="TEMP != null">TEMP,</if>
+            <if test="PRESSURE != null">PRESSURE,</if>
+            <if test="RH != null">RH,</if>
+            <if test="POWER != null">POWER,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="WS10 != null">#{WS10},</if>
+            <if test="DIR10 != null">#{DIR10},</if>
+            <if test="WS30 != null">#{WS30},</if>
+            <if test="DIR30 != null">#{DIR30},</if>
+            <if test="WS50 != null">#{WS50},</if>
+            <if test="DIR50 != null">#{DIR50},</if>
+            <if test="WS70 != null">#{WS70},</if>
+            <if test="DIR70 != null">#{DIR70},</if>
+            <if test="WSHUB != null">#{WSHUB},</if>
+            <if test="DIRHUB != null">#{DIRHUB},</if>
+            <if test="TEMP != null">#{TEMP},</if>
+            <if test="PRESSURE != null">#{PRESSURE},</if>
+            <if test="RH != null">#{RH},</if>
+            <if test="POWER != null">#{POWER},</if>
+         </trim>
+    </insert>
+
+    <update id="updateSysReli" parameterType="SysReli">
+        update sys_reli
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="DIR10 != null">DIR10 = #{DIR10},</if>
+            <if test="WS30 != null">WS30 = #{WS30},</if>
+            <if test="DIR30 != null">DIR30 = #{DIR30},</if>
+            <if test="WS50 != null">WS50 = #{WS50},</if>
+            <if test="DIR50 != null">DIR50 = #{DIR50},</if>
+            <if test="WS70 != null">WS70 = #{WS70},</if>
+            <if test="DIR70 != null">DIR70 = #{DIR70},</if>
+            <if test="WSHUB != null">WSHUB = #{WSHUB},</if>
+            <if test="DIRHUB != null">DIRHUB = #{DIRHUB},</if>
+            <if test="TEMP != null">TEMP = #{TEMP},</if>
+            <if test="PRESSURE != null">PRESSURE = #{PRESSURE},</if>
+            <if test="RH != null">RH = #{RH},</if>
+            <if test="POWER != null">POWER = #{POWER},</if>
+        </trim>
+        where WS10 = #{WS10}
+    </update>
+
+    <delete id="deleteSysReliByWS10" parameterType="String">
+        delete from sys_reli where WS10 = #{WS10}
+    </delete>
+
+    <delete id="deleteSysReliByWS10s" parameterType="String">
+        delete from sys_reli where WS10 in 
+        <foreach item="WS10" collection="array" open="(" separator="," close=")">
+            #{WS10}
+        </foreach>
+    </delete>
+</mapper>

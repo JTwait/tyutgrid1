@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.Pv1Mapper">
+    
+    <resultMap type="Pv1" id="Pv1Result">
+        <result property="id"    column="id"    />
+        <result property="date"    column="date"    />
+        <result property="number"    column="number"    />
+    </resultMap>
+
+    <sql id="selectPv1Vo">
+        select id, date, number from pv_1
+    </sql>
+
+    <select id="selectPv1List" parameterType="Pv1" resultMap="Pv1Result">
+        <include refid="selectPv1Vo"/>
+        <where>  
+            <if test="date != null  and date != ''"> and date = #{date}</if>
+            <if test="number != null "> and number = #{number}</if>
+        </where>
+    </select>
+    
+    <select id="selectPv1ById" parameterType="Integer" resultMap="Pv1Result">
+        <include refid="selectPv1Vo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertPv1" parameterType="Pv1" useGeneratedKeys="true" keyProperty="id">
+        insert into pv_1
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="date != null">date,</if>
+            <if test="number != null">number,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="date != null">#{date},</if>
+            <if test="number != null">#{number},</if>
+         </trim>
+    </insert>
+
+    <update id="updatePv1" parameterType="Pv1">
+        update pv_1
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="date != null">date = #{date},</if>
+            <if test="number != null">number = #{number},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deletePv1ById" parameterType="Integer">
+        delete from pv_1 where id = #{id}
+    </delete>
+
+    <delete id="deletePv1ByIds" parameterType="String">
+        delete from pv_1 where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.ModuleCommodityMapper">
+    
+    <resultMap type="ModuleCommodity" id="ModuleCommodityResult">
+        <result property="id"    column="id"    />
+        <result property="userName"    column="user_name"    />
+        <result property="userAccountAddress"    column="user_account_address"    />
+        <result property="stock"    column="stock"    />
+        <result property="number"    column="number"    />
+        <result property="price"    column="price"    />
+        <result property="sellingRegions"    column="selling_regions"    />
+        <result property="salesPeriod"    column="sales_period"    />
+        <result property="createTime"    column="create_time"    />
+        <result property="remark"    column="remark"    />
+    </resultMap>
+
+    <sql id="selectModuleCommodityVo">
+        select id, user_name, user_account_address, stock, number, price, selling_regions, sales_period, create_time, remark from module_commodity
+    </sql>
+
+    <select id="selectModuleCommodityList" parameterType="ModuleCommodity" resultMap="ModuleCommodityResult">
+        <include refid="selectModuleCommodityVo"/>
+        <where>  
+            <if test="userName != null  and userName != ''"> and user_name like concat('%', #{userName}, '%')</if>
+            <if test="userAccountAddress != null  and userAccountAddress != ''"> and user_account_address = #{userAccountAddress}</if>
+            <if test="stock != null "> and stock = #{stock}</if>
+            <if test="number != null "> and number = #{number}</if>
+            <if test="price != null "> and price = #{price}</if>
+            <if test="sellingRegions != null   and sellingRegions != ''"> and selling_regions = #{sellingRegions}</if>
+            <if test="salesPeriod != null  and salesPeriod != '' "> and sales_period = #{salesPeriod}</if>
+        </where>
+    </select>
+    
+    <select id="selectModuleCommodityById" parameterType="Long" resultMap="ModuleCommodityResult">
+        <include refid="selectModuleCommodityVo"/>
+        where id = #{id}
+    </select>
+
+    <select id="selectModuleCommodityByUserName" parameterType="String" resultMap="ModuleCommodityResult">
+        <include refid="selectModuleCommodityVo"/>
+        where user_name = #{user_name}
+    </select>
+
+    <insert id="insertModuleCommodity" parameterType="ModuleCommodity">
+        insert into module_commodity
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="id != null">id,</if>
+            <if test="userName != null and userName != ''">user_name,</if>
+            <if test="userAccountAddress != null and userAccountAddress != ''">user_account_address,</if>
+            <if test="stock != null">stock,</if>
+            <if test="number != null">number,</if>
+            <if test="price != null">price,</if>
+            <if test="sellingRegions != null and sellingRegions != ''">selling_regions,</if>
+            <if test="salesPeriod != null and salesPeriod != ''">sales_period,</if>
+            <if test="createTime != null">create_time,</if>
+            <if test="remark != null">remark,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="id != null">#{id},</if>
+            <if test="userName != null and userName != ''">#{userName},</if>
+            <if test="userAccountAddress != null and userAccountAddress != ''">#{userAccountAddress},</if>
+            <if test="stock != null">#{stock},</if>
+            <if test="number != null">#{number},</if>
+            <if test="price != null">#{price},</if>
+            <if test="sellingRegions != null and sellingRegions != ''">#{sellingRegions},</if>
+            <if test="salesPeriod != null and salesPeriod != ''">#{salesPeriod},</if>
+            <if test="createTime != null">#{createTime},</if>
+            <if test="remark != null">#{remark},</if>
+         </trim>
+    </insert>
+
+    <update id="updateModuleCommodity" parameterType="ModuleCommodity">
+        update module_commodity
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="userName != null and userName != ''">user_name = #{userName},</if>
+            <if test="userAccountAddress != null and userAccountAddress != ''">user_account_address = #{userAccountAddress},</if>
+            <if test="stock != null">stock = #{stock},</if>
+            <if test="number != null">number = #{number},</if>
+            <if test="price != null">price = #{price},</if>
+            <if test="sellingRegions != null">selling_regions = #{sellingRegions},</if>
+            <if test="salesPeriod != null">sales_period = #{salesPeriod},</if>
+            <if test="createTime != null">create_time = #{createTime},</if>
+            <if test="remark != null">remark = #{remark},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteModuleCommodityById" parameterType="Long">
+        delete from module_commodity where id = #{id}
+    </delete>
+
+    <delete id="deleteModuleCommodityByIds" parameterType="String">
+        delete from module_commodity where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

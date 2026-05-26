@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.SysNewwindMapper">
+    
+    <resultMap type="SysNewwind" id="SysNewwindResult">
+        <result property="id"    column="id"    />
+        <result property="date"    column="date"    />
+        <result property="a"    column="a"    />
+        <result property="b"    column="b"    />
+        <result property="c"    column="c"    />
+        <result property="d"    column="d"    />
+        <result property="e"    column="e"    />
+        <result property="f"    column="f"    />
+        <result property="g"    column="g"    />
+        <result property="h"    column="h"    />
+        <result property="power"    column="power"    />
+    </resultMap>
+
+    <sql id="selectSysNewwindVo">
+        select id, date, a, b, c, d, e, f, g, h, power from sys_newwind
+    </sql>
+
+    <select id="selectSysNewwindList" parameterType="SysNewwind" resultMap="SysNewwindResult">
+        <include refid="selectSysNewwindVo"/>
+        <where>  
+            <if test="date != null  and date != ''"> and date = #{date}</if>
+            <if test="a != null  and a != ''"> and a = #{a}</if>
+            <if test="b != null  and b != ''"> and b = #{b}</if>
+            <if test="c != null  and c != ''"> and c = #{c}</if>
+            <if test="d != null  and d != ''"> and d = #{d}</if>
+            <if test="e != null  and e != ''"> and e = #{e}</if>
+            <if test="f != null  and f != ''"> and f = #{f}</if>
+            <if test="g != null  and g != ''"> and g = #{g}</if>
+            <if test="h != null  and h != ''"> and h = #{h}</if>
+            <if test="power != null  and power != ''"> and power = #{power}</if>
+        </where>
+    </select>
+    
+    <select id="selectSysNewwindById" parameterType="Integer" resultMap="SysNewwindResult">
+        <include refid="selectSysNewwindVo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertSysNewwind" parameterType="SysNewwind" useGeneratedKeys="true" keyProperty="id">
+        insert into sys_newwind
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="date != null">date,</if>
+            <if test="a != null">a,</if>
+            <if test="b != null">b,</if>
+            <if test="c != null">c,</if>
+            <if test="d != null">d,</if>
+            <if test="e != null">e,</if>
+            <if test="f != null">f,</if>
+            <if test="g != null">g,</if>
+            <if test="h != null">h,</if>
+            <if test="power != null">power,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="date != null">#{date},</if>
+            <if test="a != null">#{a},</if>
+            <if test="b != null">#{b},</if>
+            <if test="c != null">#{c},</if>
+            <if test="d != null">#{d},</if>
+            <if test="e != null">#{e},</if>
+            <if test="f != null">#{f},</if>
+            <if test="g != null">#{g},</if>
+            <if test="h != null">#{h},</if>
+            <if test="power != null">#{power},</if>
+         </trim>
+    </insert>
+
+    <update id="updateSysNewwind" parameterType="SysNewwind">
+        update sys_newwind
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="date != null">date = #{date},</if>
+            <if test="a != null">a = #{a},</if>
+            <if test="b != null">b = #{b},</if>
+            <if test="c != null">c = #{c},</if>
+            <if test="d != null">d = #{d},</if>
+            <if test="e != null">e = #{e},</if>
+            <if test="f != null">f = #{f},</if>
+            <if test="g != null">g = #{g},</if>
+            <if test="h != null">h = #{h},</if>
+            <if test="power != null">power = #{power},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteSysNewwindById" parameterType="Integer">
+        delete from sys_newwind where id = #{id}
+    </delete>
+
+    <delete id="deleteSysNewwindByIds" parameterType="String">
+        delete from sys_newwind where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

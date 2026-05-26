@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.ModulePvMapper">
+    
+    <resultMap type="ModulePv" id="ModulePvResult">
+        <result property="id"    column="id"    />
+        <result property="date"    column="date"    />
+        <result property="pv1"    column="pv1"    />
+        <result property="pv2"    column="pv2"    />
+        <result property="pv3"    column="pv3"    />
+    </resultMap>
+
+    <sql id="selectModulePvVo">
+        select id, date, pv1, pv2, pv3 from module_pv
+    </sql>
+
+    <select id="selectModulePvList" parameterType="ModulePv" resultMap="ModulePvResult">
+        <include refid="selectModulePvVo"/>
+        <where>  
+            <if test="date != null  and date != ''"> and date = #{date}</if>
+            <if test="pv1 != null "> and pv1 = #{pv1}</if>
+            <if test="pv2 != null "> and pv2 = #{pv2}</if>
+            <if test="pv3 != null "> and pv3 = #{pv3}</if>
+        </where>
+    </select>
+    
+    <select id="selectModulePvById" parameterType="Integer" resultMap="ModulePvResult">
+        <include refid="selectModulePvVo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertModulePv" parameterType="ModulePv" useGeneratedKeys="true" keyProperty="id">
+        insert into module_pv
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="date != null">date,</if>
+            <if test="pv1 != null">pv1,</if>
+            <if test="pv2 != null">pv2,</if>
+            <if test="pv3 != null">pv3,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="date != null">#{date},</if>
+            <if test="pv1 != null">#{pv1},</if>
+            <if test="pv2 != null">#{pv2},</if>
+            <if test="pv3 != null">#{pv3},</if>
+         </trim>
+    </insert>
+
+    <update id="updateModulePv" parameterType="ModulePv">
+        update module_pv
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="date != null">date = #{date},</if>
+            <if test="pv1 != null">pv1 = #{pv1},</if>
+            <if test="pv2 != null">pv2 = #{pv2},</if>
+            <if test="pv3 != null">pv3 = #{pv3},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteModulePvById" parameterType="Integer">
+        delete from module_pv where id = #{id}
+    </delete>
+
+    <delete id="deleteModulePvByIds" parameterType="String">
+        delete from module_pv where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

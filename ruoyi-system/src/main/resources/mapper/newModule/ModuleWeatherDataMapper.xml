@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.ModuleWeatherDataMapper">
+    
+    <resultMap type="ModuleWeatherData" id="ModuleWeatherDataResult">
+        <result property="id"    column="id"    />
+        <result property="time"    column="time"    />
+        <result property="pvProduction"    column="pv_production"    />
+        <result property="windProduction"    column="wind_production"    />
+        <result property="consumption"    column="consumption"    />
+        <result property="spotMarketPrice"    column="spot_market_price"    />
+        <result property="precip1hMm"    column="precip_1h_mm"    />
+        <result property="precipTypeIdx"    column="precip_type_idx"    />
+        <result property="probPrecip1h"    column="prob_precip_1h"    />
+        <result property="clearSkyRadW"    column="clear_sky_rad_w"    />
+        <result property="clearSkyEnergy1hJ"    column="clear_sky_energy_1h_j"    />
+        <result property="diffuseRadW"    column="diffuse_rad_w"    />
+        <result property="diffuseRad1hWh"    column="diffuse_rad_1h_wh"    />
+        <result property="directRadW"    column="direct_rad_w"    />
+        <result property="directRad1hWh"    column="direct_rad_1h_wh"    />
+        <result property="globalRadW"    column="global_rad_w"    />
+        <result property="globalRad1hWh"    column="global_rad_1h_wh"    />
+        <result property="sunshineDuration1hMin"    column="sunshine_duration_1h_min"    />
+        <result property="sunAzimuthD"    column="sun_azimuth_d"    />
+        <result property="sunElevationD"    column="sun_elevation_d"    />
+        <result property="lowCloudCoverP"    column="low_cloud_cover_p"    />
+        <result property="mediumCloudCoverP"    column="medium_cloud_cover_p"    />
+        <result property="highCloudCoverP"    column="high_cloud_cover_p"    />
+        <result property="totalCloudCoverP"    column="total_cloud_cover_p"    />
+        <result property="effectiveCloudCoverP"    column="effective_cloud_cover_p"    />
+        <result property="temp"    column="temp"    />
+        <result property="relativeHumidity2mP"    column="relative_humidity_2m_p"    />
+        <result property="dewPoint2mC"    column="dew_point_2m_c"    />
+        <result property="windSpeed2mMs"    column="wind_speed_2m_ms"    />
+        <result property="windDir2mD"    column="wind_dir_2m_d"    />
+        <result property="t10mC"    column="t_10m_c"    />
+        <result property="relativeHumidity10mP"    column="relative_humidity_10m_p"    />
+        <result property="dewPoint10mC"    column="dew_point_10m_c"    />
+        <result property="windSpeed10mMs"    column="wind_speed_10m_ms"    />
+        <result property="windDir10mD"    column="wind_dir_10m_d"    />
+        <result property="t50mC"    column="t_50m_c"    />
+        <result property="relativeHumidity50mP"    column="relative_humidity_50m_p"    />
+        <result property="dewPoint50mC"    column="dew_point_50m_c"    />
+        <result property="windSpeed50mMs"    column="wind_speed_50m_ms"    />
+        <result property="windDir50mD"    column="wind_dir_50m_d"    />
+        <result property="t100mC"    column="t_100m_c"    />
+        <result property="relativeHumidity100mP"    column="relative_humidity_100m_p"    />
+        <result property="dewPoint100mC"    column="dew_point_100m_c"    />
+        <result property="windSpeed100mMs"    column="wind_speed_100m_ms"    />
+        <result property="windDir100mD"    column="wind_dir_100m_d"    />
+    </resultMap>
+
+    <sql id="selectModuleWeatherDataVo">
+        select id, time, pv_production, wind_production, consumption, spot_market_price, precip_1h_mm, precip_type_idx, prob_precip_1h, clear_sky_rad_w, clear_sky_energy_1h_j, diffuse_rad_w, diffuse_rad_1h_wh, direct_rad_w, direct_rad_1h_wh, global_rad_w, global_rad_1h_wh, sunshine_duration_1h_min, sun_azimuth_d, sun_elevation_d, low_cloud_cover_p, medium_cloud_cover_p, high_cloud_cover_p, total_cloud_cover_p, effective_cloud_cover_p, temp, relative_humidity_2m_p, dew_point_2m_c, wind_speed_2m_ms, wind_dir_2m_d, t_10m_c, relative_humidity_10m_p, dew_point_10m_c, wind_speed_10m_ms, wind_dir_10m_d, t_50m_c, relative_humidity_50m_p, dew_point_50m_c, wind_speed_50m_ms, wind_dir_50m_d, t_100m_c, relative_humidity_100m_p, dew_point_100m_c, wind_speed_100m_ms, wind_dir_100m_d from module_weather_data
+    </sql>
+
+    <select id="selectModuleWeatherDataList" parameterType="ModuleWeatherData" resultMap="ModuleWeatherDataResult">
+        <include refid="selectModuleWeatherDataVo"/>
+        <where>  
+            <if test="time != null "> and time = #{time}</if>
+            <if test="pvProduction != null "> and pv_production = #{pvProduction}</if>
+            <if test="windProduction != null "> and wind_production = #{windProduction}</if>
+            <if test="consumption != null "> and consumption = #{consumption}</if>
+            <if test="spotMarketPrice != null "> and spot_market_price = #{spotMarketPrice}</if>
+            <if test="precip1hMm != null "> and precip_1h_mm = #{precip1hMm}</if>
+            <if test="precipTypeIdx != null "> and precip_type_idx = #{precipTypeIdx}</if>
+            <if test="probPrecip1h != null "> and prob_precip_1h = #{probPrecip1h}</if>
+            <if test="clearSkyRadW != null "> and clear_sky_rad_w = #{clearSkyRadW}</if>
+            <if test="clearSkyEnergy1hJ != null "> and clear_sky_energy_1h_j = #{clearSkyEnergy1hJ}</if>
+            <if test="diffuseRadW != null "> and diffuse_rad_w = #{diffuseRadW}</if>
+            <if test="diffuseRad1hWh != null "> and diffuse_rad_1h_wh = #{diffuseRad1hWh}</if>
+            <if test="directRadW != null "> and direct_rad_w = #{directRadW}</if>
+            <if test="directRad1hWh != null "> and direct_rad_1h_wh = #{directRad1hWh}</if>
+            <if test="globalRadW != null "> and global_rad_w = #{globalRadW}</if>
+            <if test="globalRad1hWh != null "> and global_rad_1h_wh = #{globalRad1hWh}</if>
+            <if test="sunshineDuration1hMin != null "> and sunshine_duration_1h_min = #{sunshineDuration1hMin}</if>
+            <if test="sunAzimuthD != null "> and sun_azimuth_d = #{sunAzimuthD}</if>
+            <if test="sunElevationD != null "> and sun_elevation_d = #{sunElevationD}</if>
+            <if test="lowCloudCoverP != null "> and low_cloud_cover_p = #{lowCloudCoverP}</if>
+            <if test="mediumCloudCoverP != null "> and medium_cloud_cover_p = #{mediumCloudCoverP}</if>
+            <if test="highCloudCoverP != null "> and high_cloud_cover_p = #{highCloudCoverP}</if>
+            <if test="totalCloudCoverP != null "> and total_cloud_cover_p = #{totalCloudCoverP}</if>
+            <if test="effectiveCloudCoverP != null "> and effective_cloud_cover_p = #{effectiveCloudCoverP}</if>
+            <if test="temp != null "> and temp = #{temp}</if>
+            <if test="relativeHumidity2mP != null "> and relative_humidity_2m_p = #{relativeHumidity2mP}</if>
+            <if test="dewPoint2mC != null "> and dew_point_2m_c = #{dewPoint2mC}</if>
+            <if test="windSpeed2mMs != null "> and wind_speed_2m_ms = #{windSpeed2mMs}</if>
+            <if test="windDir2mD != null "> and wind_dir_2m_d = #{windDir2mD}</if>
+            <if test="t10mC != null "> and t_10m_c = #{t10mC}</if>
+            <if test="relativeHumidity10mP != null "> and relative_humidity_10m_p = #{relativeHumidity10mP}</if>
+            <if test="dewPoint10mC != null "> and dew_point_10m_c = #{dewPoint10mC}</if>
+            <if test="windSpeed10mMs != null "> and wind_speed_10m_ms = #{windSpeed10mMs}</if>
+            <if test="windDir10mD != null "> and wind_dir_10m_d = #{windDir10mD}</if>
+            <if test="t50mC != null "> and t_50m_c = #{t50mC}</if>
+            <if test="relativeHumidity50mP != null "> and relative_humidity_50m_p = #{relativeHumidity50mP}</if>
+            <if test="dewPoint50mC != null "> and dew_point_50m_c = #{dewPoint50mC}</if>
+            <if test="windSpeed50mMs != null "> and wind_speed_50m_ms = #{windSpeed50mMs}</if>
+            <if test="windDir50mD != null "> and wind_dir_50m_d = #{windDir50mD}</if>
+            <if test="t100mC != null "> and t_100m_c = #{t100mC}</if>
+            <if test="relativeHumidity100mP != null "> and relative_humidity_100m_p = #{relativeHumidity100mP}</if>
+            <if test="dewPoint100mC != null "> and dew_point_100m_c = #{dewPoint100mC}</if>
+            <if test="windSpeed100mMs != null "> and wind_speed_100m_ms = #{windSpeed100mMs}</if>
+            <if test="windDir100mD != null "> and wind_dir_100m_d = #{windDir100mD}</if>
+        </where>
+    </select>
+    
+    <select id="selectModuleWeatherDataById" parameterType="Long" resultMap="ModuleWeatherDataResult">
+        <include refid="selectModuleWeatherDataVo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertModuleWeatherData" parameterType="ModuleWeatherData" useGeneratedKeys="true" keyProperty="id">
+        insert into module_weather_data
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="time != null">time,</if>
+            <if test="pvProduction != null">pv_production,</if>
+            <if test="windProduction != null">wind_production,</if>
+            <if test="consumption != null">consumption,</if>
+            <if test="spotMarketPrice != null">spot_market_price,</if>
+            <if test="precip1hMm != null">precip_1h_mm,</if>
+            <if test="precipTypeIdx != null">precip_type_idx,</if>
+            <if test="probPrecip1h != null">prob_precip_1h,</if>
+            <if test="clearSkyRadW != null">clear_sky_rad_w,</if>
+            <if test="clearSkyEnergy1hJ != null">clear_sky_energy_1h_j,</if>
+            <if test="diffuseRadW != null">diffuse_rad_w,</if>
+            <if test="diffuseRad1hWh != null">diffuse_rad_1h_wh,</if>
+            <if test="directRadW != null">direct_rad_w,</if>
+            <if test="directRad1hWh != null">direct_rad_1h_wh,</if>
+            <if test="globalRadW != null">global_rad_w,</if>
+            <if test="globalRad1hWh != null">global_rad_1h_wh,</if>
+            <if test="sunshineDuration1hMin != null">sunshine_duration_1h_min,</if>
+            <if test="sunAzimuthD != null">sun_azimuth_d,</if>
+            <if test="sunElevationD != null">sun_elevation_d,</if>
+            <if test="lowCloudCoverP != null">low_cloud_cover_p,</if>
+            <if test="mediumCloudCoverP != null">medium_cloud_cover_p,</if>
+            <if test="highCloudCoverP != null">high_cloud_cover_p,</if>
+            <if test="totalCloudCoverP != null">total_cloud_cover_p,</if>
+            <if test="effectiveCloudCoverP != null">effective_cloud_cover_p,</if>
+            <if test="temp != null">temp,</if>
+            <if test="relativeHumidity2mP != null">relative_humidity_2m_p,</if>
+            <if test="dewPoint2mC != null">dew_point_2m_c,</if>
+            <if test="windSpeed2mMs != null">wind_speed_2m_ms,</if>
+            <if test="windDir2mD != null">wind_dir_2m_d,</if>
+            <if test="t10mC != null">t_10m_c,</if>
+            <if test="relativeHumidity10mP != null">relative_humidity_10m_p,</if>
+            <if test="dewPoint10mC != null">dew_point_10m_c,</if>
+            <if test="windSpeed10mMs != null">wind_speed_10m_ms,</if>
+            <if test="windDir10mD != null">wind_dir_10m_d,</if>
+            <if test="t50mC != null">t_50m_c,</if>
+            <if test="relativeHumidity50mP != null">relative_humidity_50m_p,</if>
+            <if test="dewPoint50mC != null">dew_point_50m_c,</if>
+            <if test="windSpeed50mMs != null">wind_speed_50m_ms,</if>
+            <if test="windDir50mD != null">wind_dir_50m_d,</if>
+            <if test="t100mC != null">t_100m_c,</if>
+            <if test="relativeHumidity100mP != null">relative_humidity_100m_p,</if>
+            <if test="dewPoint100mC != null">dew_point_100m_c,</if>
+            <if test="windSpeed100mMs != null">wind_speed_100m_ms,</if>
+            <if test="windDir100mD != null">wind_dir_100m_d,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="time != null">#{time},</if>
+            <if test="pvProduction != null">#{pvProduction},</if>
+            <if test="windProduction != null">#{windProduction},</if>
+            <if test="consumption != null">#{consumption},</if>
+            <if test="spotMarketPrice != null">#{spotMarketPrice},</if>
+            <if test="precip1hMm != null">#{precip1hMm},</if>
+            <if test="precipTypeIdx != null">#{precipTypeIdx},</if>
+            <if test="probPrecip1h != null">#{probPrecip1h},</if>
+            <if test="clearSkyRadW != null">#{clearSkyRadW},</if>
+            <if test="clearSkyEnergy1hJ != null">#{clearSkyEnergy1hJ},</if>
+            <if test="diffuseRadW != null">#{diffuseRadW},</if>
+            <if test="diffuseRad1hWh != null">#{diffuseRad1hWh},</if>
+            <if test="directRadW != null">#{directRadW},</if>
+            <if test="directRad1hWh != null">#{directRad1hWh},</if>
+            <if test="globalRadW != null">#{globalRadW},</if>
+            <if test="globalRad1hWh != null">#{globalRad1hWh},</if>
+            <if test="sunshineDuration1hMin != null">#{sunshineDuration1hMin},</if>
+            <if test="sunAzimuthD != null">#{sunAzimuthD},</if>
+            <if test="sunElevationD != null">#{sunElevationD},</if>
+            <if test="lowCloudCoverP != null">#{lowCloudCoverP},</if>
+            <if test="mediumCloudCoverP != null">#{mediumCloudCoverP},</if>
+            <if test="highCloudCoverP != null">#{highCloudCoverP},</if>
+            <if test="totalCloudCoverP != null">#{totalCloudCoverP},</if>
+            <if test="effectiveCloudCoverP != null">#{effectiveCloudCoverP},</if>
+            <if test="temp != null">#{temp},</if>
+            <if test="relativeHumidity2mP != null">#{relativeHumidity2mP},</if>
+            <if test="dewPoint2mC != null">#{dewPoint2mC},</if>
+            <if test="windSpeed2mMs != null">#{windSpeed2mMs},</if>
+            <if test="windDir2mD != null">#{windDir2mD},</if>
+            <if test="t10mC != null">#{t10mC},</if>
+            <if test="relativeHumidity10mP != null">#{relativeHumidity10mP},</if>
+            <if test="dewPoint10mC != null">#{dewPoint10mC},</if>
+            <if test="windSpeed10mMs != null">#{windSpeed10mMs},</if>
+            <if test="windDir10mD != null">#{windDir10mD},</if>
+            <if test="t50mC != null">#{t50mC},</if>
+            <if test="relativeHumidity50mP != null">#{relativeHumidity50mP},</if>
+            <if test="dewPoint50mC != null">#{dewPoint50mC},</if>
+            <if test="windSpeed50mMs != null">#{windSpeed50mMs},</if>
+            <if test="windDir50mD != null">#{windDir50mD},</if>
+            <if test="t100mC != null">#{t100mC},</if>
+            <if test="relativeHumidity100mP != null">#{relativeHumidity100mP},</if>
+            <if test="dewPoint100mC != null">#{dewPoint100mC},</if>
+            <if test="windSpeed100mMs != null">#{windSpeed100mMs},</if>
+            <if test="windDir100mD != null">#{windDir100mD},</if>
+         </trim>
+    </insert>
+
+    <update id="updateModuleWeatherData" parameterType="ModuleWeatherData">
+        update module_weather_data
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="time != null">time = #{time},</if>
+            <if test="pvProduction != null">pv_production = #{pvProduction},</if>
+            <if test="windProduction != null">wind_production = #{windProduction},</if>
+            <if test="consumption != null">consumption = #{consumption},</if>
+            <if test="spotMarketPrice != null">spot_market_price = #{spotMarketPrice},</if>
+            <if test="precip1hMm != null">precip_1h_mm = #{precip1hMm},</if>
+            <if test="precipTypeIdx != null">precip_type_idx = #{precipTypeIdx},</if>
+            <if test="probPrecip1h != null">prob_precip_1h = #{probPrecip1h},</if>
+            <if test="clearSkyRadW != null">clear_sky_rad_w = #{clearSkyRadW},</if>
+            <if test="clearSkyEnergy1hJ != null">clear_sky_energy_1h_j = #{clearSkyEnergy1hJ},</if>
+            <if test="diffuseRadW != null">diffuse_rad_w = #{diffuseRadW},</if>
+            <if test="diffuseRad1hWh != null">diffuse_rad_1h_wh = #{diffuseRad1hWh},</if>
+            <if test="directRadW != null">direct_rad_w = #{directRadW},</if>
+            <if test="directRad1hWh != null">direct_rad_1h_wh = #{directRad1hWh},</if>
+            <if test="globalRadW != null">global_rad_w = #{globalRadW},</if>
+            <if test="globalRad1hWh != null">global_rad_1h_wh = #{globalRad1hWh},</if>
+            <if test="sunshineDuration1hMin != null">sunshine_duration_1h_min = #{sunshineDuration1hMin},</if>
+            <if test="sunAzimuthD != null">sun_azimuth_d = #{sunAzimuthD},</if>
+            <if test="sunElevationD != null">sun_elevation_d = #{sunElevationD},</if>
+            <if test="lowCloudCoverP != null">low_cloud_cover_p = #{lowCloudCoverP},</if>
+            <if test="mediumCloudCoverP != null">medium_cloud_cover_p = #{mediumCloudCoverP},</if>
+            <if test="highCloudCoverP != null">high_cloud_cover_p = #{highCloudCoverP},</if>
+            <if test="totalCloudCoverP != null">total_cloud_cover_p = #{totalCloudCoverP},</if>
+            <if test="effectiveCloudCoverP != null">effective_cloud_cover_p = #{effectiveCloudCoverP},</if>
+            <if test="temp != null">temp = #{temp},</if>
+            <if test="relativeHumidity2mP != null">relative_humidity_2m_p = #{relativeHumidity2mP},</if>
+            <if test="dewPoint2mC != null">dew_point_2m_c = #{dewPoint2mC},</if>
+            <if test="windSpeed2mMs != null">wind_speed_2m_ms = #{windSpeed2mMs},</if>
+            <if test="windDir2mD != null">wind_dir_2m_d = #{windDir2mD},</if>
+            <if test="t10mC != null">t_10m_c = #{t10mC},</if>
+            <if test="relativeHumidity10mP != null">relative_humidity_10m_p = #{relativeHumidity10mP},</if>
+            <if test="dewPoint10mC != null">dew_point_10m_c = #{dewPoint10mC},</if>
+            <if test="windSpeed10mMs != null">wind_speed_10m_ms = #{windSpeed10mMs},</if>
+            <if test="windDir10mD != null">wind_dir_10m_d = #{windDir10mD},</if>
+            <if test="t50mC != null">t_50m_c = #{t50mC},</if>
+            <if test="relativeHumidity50mP != null">relative_humidity_50m_p = #{relativeHumidity50mP},</if>
+            <if test="dewPoint50mC != null">dew_point_50m_c = #{dewPoint50mC},</if>
+            <if test="windSpeed50mMs != null">wind_speed_50m_ms = #{windSpeed50mMs},</if>
+            <if test="windDir50mD != null">wind_dir_50m_d = #{windDir50mD},</if>
+            <if test="t100mC != null">t_100m_c = #{t100mC},</if>
+            <if test="relativeHumidity100mP != null">relative_humidity_100m_p = #{relativeHumidity100mP},</if>
+            <if test="dewPoint100mC != null">dew_point_100m_c = #{dewPoint100mC},</if>
+            <if test="windSpeed100mMs != null">wind_speed_100m_ms = #{windSpeed100mMs},</if>
+            <if test="windDir100mD != null">wind_dir_100m_d = #{windDir100mD},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteModuleWeatherDataById" parameterType="Long">
+        delete from module_weather_data where id = #{id}
+    </delete>
+
+    <delete id="deleteModuleWeatherDataByIds" parameterType="String">
+        delete from module_weather_data where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

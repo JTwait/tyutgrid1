@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.SysTestWindMapper">
+    
+    <resultMap type="SysTestWind" id="SysTestWindResult">
+        <result property="id"    column="id"    />
+        <result property="testTruth"    column="test_truth"    />
+        <result property="testPred"    column="test_pred"    />
+    </resultMap>
+
+    <sql id="selectSysTestWindVo">
+        select id, test_truth, test_pred from sys_test_wind
+    </sql>
+
+    <select id="selectSysTestWindList" parameterType="SysTestWind" resultMap="SysTestWindResult">
+        <include refid="selectSysTestWindVo"/>
+        <where>  
+            <if test="testTruth != null  and testTruth != ''"> and test_truth = #{testTruth}</if>
+            <if test="testPred != null  and testPred != ''"> and test_pred = #{testPred}</if>
+        </where>
+    </select>
+    
+    <select id="selectSysTestWindById" parameterType="Integer" resultMap="SysTestWindResult">
+        <include refid="selectSysTestWindVo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertSysTestWind" parameterType="SysTestWind">
+        insert into sys_test_wind
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="id != null">id,</if>
+            <if test="testTruth != null">test_truth,</if>
+            <if test="testPred != null">test_pred,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="id != null">#{id},</if>
+            <if test="testTruth != null">#{testTruth},</if>
+            <if test="testPred != null">#{testPred},</if>
+         </trim>
+    </insert>
+
+    <update id="updateSysTestWind" parameterType="SysTestWind">
+        update sys_test_wind
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="testTruth != null">test_truth = #{testTruth},</if>
+            <if test="testPred != null">test_pred = #{testPred},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteSysTestWindById" parameterType="Integer">
+        delete from sys_test_wind where id = #{id}
+    </delete>
+
+    <delete id="deleteSysTestWindByIds" parameterType="String">
+        delete from sys_test_wind where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

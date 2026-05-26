@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.SysReli1Mapper">
+    
+    <resultMap type="SysReli1" id="SysReli1Result">
+        <result property="activeEnergyDeliveredReceived"    column="Active_Energy_Delivered_Received"    />
+        <result property="currentPhaseAverage"    column="Current_Phase_Average"    />
+        <result property="activePower"    column="Active_Power"    />
+        <result property="windSpeed"    column="Wind_Speed"    />
+        <result property="weatherTemperatureCelsius"    column="Weather_Temperature_Celsius"    />
+        <result property="weatherRelativeHumidity"    column="Weather_Relative_Humidity"    />
+        <result property="globalHorizontalRadiation"    column="Global_Horizontal_Radiation"    />
+        <result property="diffuseHorizontalRadiation"    column="Diffuse_Horizontal_Radiation"    />
+        <result property="windDirection"    column="Wind_Direction"    />
+        <result property="weatherDailyRainfall"    column="Weather_Daily_Rainfall"    />
+        <result property="radiationGlobalTilted"    column="Radiation_Global_Tilted"    />
+        <result property="radiationDiffuseTilted"    column="Radiation_Diffuse_Tilted"    />
+    </resultMap>
+
+    <sql id="selectSysReli1Vo">
+        select Active_Energy_Delivered_Received, Current_Phase_Average, Active_Power, Wind_Speed, Weather_Temperature_Celsius, Weather_Relative_Humidity, Global_Horizontal_Radiation, Diffuse_Horizontal_Radiation, Wind_Direction, Weather_Daily_Rainfall, Radiation_Global_Tilted, Radiation_Diffuse_Tilted from sys_reli1
+    </sql>
+
+    <select id="selectSysReli1List" parameterType="SysReli1" resultMap="SysReli1Result">
+        <include refid="selectSysReli1Vo"/>
+        <where>  
+            <if test="activeEnergyDeliveredReceived != null  and activeEnergyDeliveredReceived != ''"> and Active_Energy_Delivered_Received = #{activeEnergyDeliveredReceived}</if>
+            <if test="currentPhaseAverage != null  and currentPhaseAverage != ''"> and Current_Phase_Average = #{currentPhaseAverage}</if>
+            <if test="activePower != null  and activePower != ''"> and Active_Power = #{activePower}</if>
+            <if test="windSpeed != null  and windSpeed != ''"> and Wind_Speed = #{windSpeed}</if>
+            <if test="weatherTemperatureCelsius != null  and weatherTemperatureCelsius != ''"> and Weather_Temperature_Celsius = #{weatherTemperatureCelsius}</if>
+            <if test="weatherRelativeHumidity != null  and weatherRelativeHumidity != ''"> and Weather_Relative_Humidity = #{weatherRelativeHumidity}</if>
+            <if test="globalHorizontalRadiation != null  and globalHorizontalRadiation != ''"> and Global_Horizontal_Radiation = #{globalHorizontalRadiation}</if>
+            <if test="diffuseHorizontalRadiation != null  and diffuseHorizontalRadiation != ''"> and Diffuse_Horizontal_Radiation = #{diffuseHorizontalRadiation}</if>
+            <if test="windDirection != null  and windDirection != ''"> and Wind_Direction = #{windDirection}</if>
+            <if test="weatherDailyRainfall != null  and weatherDailyRainfall != ''"> and Weather_Daily_Rainfall = #{weatherDailyRainfall}</if>
+            <if test="radiationGlobalTilted != null  and radiationGlobalTilted != ''"> and Radiation_Global_Tilted = #{radiationGlobalTilted}</if>
+            <if test="radiationDiffuseTilted != null  and radiationDiffuseTilted != ''"> and Radiation_Diffuse_Tilted = #{radiationDiffuseTilted}</if>
+        </where>
+    </select>
+    
+    <select id="selectSysReli1ByActiveEnergyDeliveredReceived" parameterType="String" resultMap="SysReli1Result">
+        <include refid="selectSysReli1Vo"/>
+        where Active_Energy_Delivered_Received = #{activeEnergyDeliveredReceived}
+    </select>
+
+    <insert id="insertSysReli1" parameterType="SysReli1">
+        insert into sys_reli1
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="activeEnergyDeliveredReceived != null">Active_Energy_Delivered_Received,</if>
+            <if test="currentPhaseAverage != null">Current_Phase_Average,</if>
+            <if test="activePower != null">Active_Power,</if>
+            <if test="windSpeed != null">Wind_Speed,</if>
+            <if test="weatherTemperatureCelsius != null">Weather_Temperature_Celsius,</if>
+            <if test="weatherRelativeHumidity != null">Weather_Relative_Humidity,</if>
+            <if test="globalHorizontalRadiation != null">Global_Horizontal_Radiation,</if>
+            <if test="diffuseHorizontalRadiation != null">Diffuse_Horizontal_Radiation,</if>
+            <if test="windDirection != null">Wind_Direction,</if>
+            <if test="weatherDailyRainfall != null">Weather_Daily_Rainfall,</if>
+            <if test="radiationGlobalTilted != null">Radiation_Global_Tilted,</if>
+            <if test="radiationDiffuseTilted != null">Radiation_Diffuse_Tilted,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="activeEnergyDeliveredReceived != null">#{activeEnergyDeliveredReceived},</if>
+            <if test="currentPhaseAverage != null">#{currentPhaseAverage},</if>
+            <if test="activePower != null">#{activePower},</if>
+            <if test="windSpeed != null">#{windSpeed},</if>
+            <if test="weatherTemperatureCelsius != null">#{weatherTemperatureCelsius},</if>
+            <if test="weatherRelativeHumidity != null">#{weatherRelativeHumidity},</if>
+            <if test="globalHorizontalRadiation != null">#{globalHorizontalRadiation},</if>
+            <if test="diffuseHorizontalRadiation != null">#{diffuseHorizontalRadiation},</if>
+            <if test="windDirection != null">#{windDirection},</if>
+            <if test="weatherDailyRainfall != null">#{weatherDailyRainfall},</if>
+            <if test="radiationGlobalTilted != null">#{radiationGlobalTilted},</if>
+            <if test="radiationDiffuseTilted != null">#{radiationDiffuseTilted},</if>
+         </trim>
+    </insert>
+
+    <update id="updateSysReli1" parameterType="SysReli1">
+        update sys_reli1
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="currentPhaseAverage != null">Current_Phase_Average = #{currentPhaseAverage},</if>
+            <if test="activePower != null">Active_Power = #{activePower},</if>
+            <if test="windSpeed != null">Wind_Speed = #{windSpeed},</if>
+            <if test="weatherTemperatureCelsius != null">Weather_Temperature_Celsius = #{weatherTemperatureCelsius},</if>
+            <if test="weatherRelativeHumidity != null">Weather_Relative_Humidity = #{weatherRelativeHumidity},</if>
+            <if test="globalHorizontalRadiation != null">Global_Horizontal_Radiation = #{globalHorizontalRadiation},</if>
+            <if test="diffuseHorizontalRadiation != null">Diffuse_Horizontal_Radiation = #{diffuseHorizontalRadiation},</if>
+            <if test="windDirection != null">Wind_Direction = #{windDirection},</if>
+            <if test="weatherDailyRainfall != null">Weather_Daily_Rainfall = #{weatherDailyRainfall},</if>
+            <if test="radiationGlobalTilted != null">Radiation_Global_Tilted = #{radiationGlobalTilted},</if>
+            <if test="radiationDiffuseTilted != null">Radiation_Diffuse_Tilted = #{radiationDiffuseTilted},</if>
+        </trim>
+        where Active_Energy_Delivered_Received = #{activeEnergyDeliveredReceived}
+    </update>
+
+    <delete id="deleteSysReli1ByActiveEnergyDeliveredReceived" parameterType="String">
+        delete from sys_reli1 where Active_Energy_Delivered_Received = #{activeEnergyDeliveredReceived}
+    </delete>
+
+    <delete id="deleteSysReli1ByActiveEnergyDeliveredReceiveds" parameterType="String">
+        delete from sys_reli1 where Active_Energy_Delivered_Received in 
+        <foreach item="activeEnergyDeliveredReceived" collection="array" open="(" separator="," close=")">
+            #{activeEnergyDeliveredReceived}
+        </foreach>
+    </delete>
+</mapper>

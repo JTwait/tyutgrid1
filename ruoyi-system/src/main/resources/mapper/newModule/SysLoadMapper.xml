@@ -1,0 +1,1661 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.SysLoadMapper">
+    
+    <resultMap type="SysLoad" id="SysLoadResult">
+        <result property="id"    column="id"    />
+        <result property="date"    column="date"    />
+        <result property="colA0"    column="col_a0"    />
+        <result property="colA1"    column="col_a1"    />
+        <result property="colA2"    column="col_a2"    />
+        <result property="colA3"    column="col_a3"    />
+        <result property="colA4"    column="col_a4"    />
+        <result property="colA5"    column="col_a5"    />
+        <result property="colA6"    column="col_a6"    />
+        <result property="colA7"    column="col_a7"    />
+        <result property="colA8"    column="col_a8"    />
+        <result property="colA9"    column="col_a9"    />
+        <result property="colA10"    column="col_a10"    />
+        <result property="colA11"    column="col_a11"    />
+        <result property="colA12"    column="col_a12"    />
+        <result property="colA13"    column="col_a13"    />
+        <result property="colA14"    column="col_a14"    />
+        <result property="colA15"    column="col_a15"    />
+        <result property="colA16"    column="col_a16"    />
+        <result property="colA17"    column="col_a17"    />
+        <result property="colA18"    column="col_a18"    />
+        <result property="colA19"    column="col_a19"    />
+        <result property="colA20"    column="col_a20"    />
+        <result property="colA21"    column="col_a21"    />
+        <result property="colA22"    column="col_a22"    />
+        <result property="colA23"    column="col_a23"    />
+        <result property="colA24"    column="col_a24"    />
+        <result property="colA25"    column="col_a25"    />
+        <result property="colA26"    column="col_a26"    />
+        <result property="colA27"    column="col_a27"    />
+        <result property="colA28"    column="col_a28"    />
+        <result property="colA29"    column="col_a29"    />
+        <result property="colA30"    column="col_a30"    />
+        <result property="colA31"    column="col_a31"    />
+        <result property="colA32"    column="col_a32"    />
+        <result property="colA33"    column="col_a33"    />
+        <result property="colA34"    column="col_a34"    />
+        <result property="colA35"    column="col_a35"    />
+        <result property="colA36"    column="col_a36"    />
+        <result property="colA37"    column="col_a37"    />
+        <result property="colA38"    column="col_a38"    />
+        <result property="colA39"    column="col_a39"    />
+        <result property="colA40"    column="col_a40"    />
+        <result property="colA41"    column="col_a41"    />
+        <result property="colA42"    column="col_a42"    />
+        <result property="colA43"    column="col_a43"    />
+        <result property="colA44"    column="col_a44"    />
+        <result property="colA45"    column="col_a45"    />
+        <result property="colA46"    column="col_a46"    />
+        <result property="colA47"    column="col_a47"    />
+        <result property="colA48"    column="col_a48"    />
+        <result property="colA49"    column="col_a49"    />
+        <result property="colA50"    column="col_a50"    />
+        <result property="colA51"    column="col_a51"    />
+        <result property="colA52"    column="col_a52"    />
+        <result property="colA53"    column="col_a53"    />
+        <result property="colA54"    column="col_a54"    />
+        <result property="colA55"    column="col_a55"    />
+        <result property="colA56"    column="col_a56"    />
+        <result property="colA57"    column="col_a57"    />
+        <result property="colA58"    column="col_a58"    />
+        <result property="colA59"    column="col_a59"    />
+        <result property="colA60"    column="col_a60"    />
+        <result property="colA61"    column="col_a61"    />
+        <result property="colA62"    column="col_a62"    />
+        <result property="colA63"    column="col_a63"    />
+        <result property="colA64"    column="col_a64"    />
+        <result property="colA65"    column="col_a65"    />
+        <result property="colA66"    column="col_a66"    />
+        <result property="colA67"    column="col_a67"    />
+        <result property="colA68"    column="col_a68"    />
+        <result property="colA69"    column="col_a69"    />
+        <result property="colA70"    column="col_a70"    />
+        <result property="colA71"    column="col_a71"    />
+        <result property="colA72"    column="col_a72"    />
+        <result property="colA73"    column="col_a73"    />
+        <result property="colA74"    column="col_a74"    />
+        <result property="colA75"    column="col_a75"    />
+        <result property="colA76"    column="col_a76"    />
+        <result property="colA77"    column="col_a77"    />
+        <result property="colA78"    column="col_a78"    />
+        <result property="colA79"    column="col_a79"    />
+        <result property="colA80"    column="col_a80"    />
+        <result property="colA81"    column="col_a81"    />
+        <result property="colA82"    column="col_a82"    />
+        <result property="colA83"    column="col_a83"    />
+        <result property="colA84"    column="col_a84"    />
+        <result property="colA85"    column="col_a85"    />
+        <result property="colA86"    column="col_a86"    />
+        <result property="colA87"    column="col_a87"    />
+        <result property="colA88"    column="col_a88"    />
+        <result property="colA89"    column="col_a89"    />
+        <result property="colA90"    column="col_a90"    />
+        <result property="colA91"    column="col_a91"    />
+        <result property="colA92"    column="col_a92"    />
+        <result property="colA93"    column="col_a93"    />
+        <result property="colA94"    column="col_a94"    />
+        <result property="colA95"    column="col_a95"    />
+        <result property="colA96"    column="col_a96"    />
+        <result property="colA97"    column="col_a97"    />
+        <result property="colA98"    column="col_a98"    />
+        <result property="colA99"    column="col_a99"    />
+        <result property="colA100"    column="col_a100"    />
+        <result property="colA101"    column="col_a101"    />
+        <result property="colA102"    column="col_a102"    />
+        <result property="colA103"    column="col_a103"    />
+        <result property="colA104"    column="col_a104"    />
+        <result property="colA105"    column="col_a105"    />
+        <result property="colA106"    column="col_a106"    />
+        <result property="colA107"    column="col_a107"    />
+        <result property="colA108"    column="col_a108"    />
+        <result property="colA109"    column="col_a109"    />
+        <result property="colA110"    column="col_a110"    />
+        <result property="colA111"    column="col_a111"    />
+        <result property="colA112"    column="col_a112"    />
+        <result property="colA113"    column="col_a113"    />
+        <result property="colA114"    column="col_a114"    />
+        <result property="colA115"    column="col_a115"    />
+        <result property="colA116"    column="col_a116"    />
+        <result property="colA117"    column="col_a117"    />
+        <result property="colA118"    column="col_a118"    />
+        <result property="colA119"    column="col_a119"    />
+        <result property="colA120"    column="col_a120"    />
+        <result property="colA121"    column="col_a121"    />
+        <result property="colA122"    column="col_a122"    />
+        <result property="colA123"    column="col_a123"    />
+        <result property="colA124"    column="col_a124"    />
+        <result property="colA125"    column="col_a125"    />
+        <result property="colA126"    column="col_a126"    />
+        <result property="colA127"    column="col_a127"    />
+        <result property="colA128"    column="col_a128"    />
+        <result property="colA129"    column="col_a129"    />
+        <result property="colA130"    column="col_a130"    />
+        <result property="colA131"    column="col_a131"    />
+        <result property="colA132"    column="col_a132"    />
+        <result property="colA133"    column="col_a133"    />
+        <result property="colA134"    column="col_a134"    />
+        <result property="colA135"    column="col_a135"    />
+        <result property="colA136"    column="col_a136"    />
+        <result property="colA137"    column="col_a137"    />
+        <result property="colA138"    column="col_a138"    />
+        <result property="colA139"    column="col_a139"    />
+        <result property="colA140"    column="col_a140"    />
+        <result property="colA141"    column="col_a141"    />
+        <result property="colA142"    column="col_a142"    />
+        <result property="colA143"    column="col_a143"    />
+        <result property="colA144"    column="col_a144"    />
+        <result property="colA145"    column="col_a145"    />
+        <result property="colA146"    column="col_a146"    />
+        <result property="colA147"    column="col_a147"    />
+        <result property="colA148"    column="col_a148"    />
+        <result property="colA149"    column="col_a149"    />
+        <result property="colA150"    column="col_a150"    />
+        <result property="colA151"    column="col_a151"    />
+        <result property="colA152"    column="col_a152"    />
+        <result property="colA153"    column="col_a153"    />
+        <result property="colA154"    column="col_a154"    />
+        <result property="colA155"    column="col_a155"    />
+        <result property="colA156"    column="col_a156"    />
+        <result property="colA157"    column="col_a157"    />
+        <result property="colA158"    column="col_a158"    />
+        <result property="colA159"    column="col_a159"    />
+        <result property="colA160"    column="col_a160"    />
+        <result property="colA161"    column="col_a161"    />
+        <result property="colA162"    column="col_a162"    />
+        <result property="colA163"    column="col_a163"    />
+        <result property="colA164"    column="col_a164"    />
+        <result property="colA165"    column="col_a165"    />
+        <result property="colA166"    column="col_a166"    />
+        <result property="colA167"    column="col_a167"    />
+        <result property="colA168"    column="col_a168"    />
+        <result property="colA169"    column="col_a169"    />
+        <result property="colA170"    column="col_a170"    />
+        <result property="colA171"    column="col_a171"    />
+        <result property="colA172"    column="col_a172"    />
+        <result property="colA173"    column="col_a173"    />
+        <result property="colA174"    column="col_a174"    />
+        <result property="colA175"    column="col_a175"    />
+        <result property="colA176"    column="col_a176"    />
+        <result property="colA177"    column="col_a177"    />
+        <result property="colA178"    column="col_a178"    />
+        <result property="colA179"    column="col_a179"    />
+        <result property="colA180"    column="col_a180"    />
+        <result property="colA181"    column="col_a181"    />
+        <result property="colA182"    column="col_a182"    />
+        <result property="colA183"    column="col_a183"    />
+        <result property="colA184"    column="col_a184"    />
+        <result property="colA185"    column="col_a185"    />
+        <result property="colA186"    column="col_a186"    />
+        <result property="colA187"    column="col_a187"    />
+        <result property="colA188"    column="col_a188"    />
+        <result property="colA189"    column="col_a189"    />
+        <result property="colA190"    column="col_a190"    />
+        <result property="colA191"    column="col_a191"    />
+        <result property="colA192"    column="col_a192"    />
+        <result property="colA193"    column="col_a193"    />
+        <result property="colA194"    column="col_a194"    />
+        <result property="colA195"    column="col_a195"    />
+        <result property="colA196"    column="col_a196"    />
+        <result property="colA197"    column="col_a197"    />
+        <result property="colA198"    column="col_a198"    />
+        <result property="colA199"    column="col_a199"    />
+        <result property="colA200"    column="col_a200"    />
+        <result property="colA201"    column="col_a201"    />
+        <result property="colA202"    column="col_a202"    />
+        <result property="colA203"    column="col_a203"    />
+        <result property="colA204"    column="col_a204"    />
+        <result property="colA205"    column="col_a205"    />
+        <result property="colA206"    column="col_a206"    />
+        <result property="colA207"    column="col_a207"    />
+        <result property="colA208"    column="col_a208"    />
+        <result property="colA209"    column="col_a209"    />
+        <result property="colA210"    column="col_a210"    />
+        <result property="colA211"    column="col_a211"    />
+        <result property="colA212"    column="col_a212"    />
+        <result property="colA213"    column="col_a213"    />
+        <result property="colA214"    column="col_a214"    />
+        <result property="colA215"    column="col_a215"    />
+        <result property="colA216"    column="col_a216"    />
+        <result property="colA217"    column="col_a217"    />
+        <result property="colA218"    column="col_a218"    />
+        <result property="colA219"    column="col_a219"    />
+        <result property="colA220"    column="col_a220"    />
+        <result property="colA221"    column="col_a221"    />
+        <result property="colA222"    column="col_a222"    />
+        <result property="colA223"    column="col_a223"    />
+        <result property="colA224"    column="col_a224"    />
+        <result property="colA225"    column="col_a225"    />
+        <result property="colA226"    column="col_a226"    />
+        <result property="colA227"    column="col_a227"    />
+        <result property="colA228"    column="col_a228"    />
+        <result property="colA229"    column="col_a229"    />
+        <result property="colA230"    column="col_a230"    />
+        <result property="colA231"    column="col_a231"    />
+        <result property="colA232"    column="col_a232"    />
+        <result property="colA233"    column="col_a233"    />
+        <result property="colA234"    column="col_a234"    />
+        <result property="colA235"    column="col_a235"    />
+        <result property="colA236"    column="col_a236"    />
+        <result property="colA237"    column="col_a237"    />
+        <result property="colA238"    column="col_a238"    />
+        <result property="colA239"    column="col_a239"    />
+        <result property="colA240"    column="col_a240"    />
+        <result property="colA241"    column="col_a241"    />
+        <result property="colA242"    column="col_a242"    />
+        <result property="colA243"    column="col_a243"    />
+        <result property="colA244"    column="col_a244"    />
+        <result property="colA245"    column="col_a245"    />
+        <result property="colA246"    column="col_a246"    />
+        <result property="colA247"    column="col_a247"    />
+        <result property="colA248"    column="col_a248"    />
+        <result property="colA249"    column="col_a249"    />
+        <result property="colA250"    column="col_a250"    />
+        <result property="colA251"    column="col_a251"    />
+        <result property="colA252"    column="col_a252"    />
+        <result property="colA253"    column="col_a253"    />
+        <result property="colA254"    column="col_a254"    />
+        <result property="colA255"    column="col_a255"    />
+        <result property="colA256"    column="col_a256"    />
+        <result property="colA257"    column="col_a257"    />
+        <result property="colA258"    column="col_a258"    />
+        <result property="colA259"    column="col_a259"    />
+        <result property="colA260"    column="col_a260"    />
+        <result property="colA261"    column="col_a261"    />
+        <result property="colA262"    column="col_a262"    />
+        <result property="colA263"    column="col_a263"    />
+        <result property="colA264"    column="col_a264"    />
+        <result property="colA265"    column="col_a265"    />
+        <result property="colA266"    column="col_a266"    />
+        <result property="colA267"    column="col_a267"    />
+        <result property="colA268"    column="col_a268"    />
+        <result property="colA269"    column="col_a269"    />
+        <result property="colA270"    column="col_a270"    />
+        <result property="colA271"    column="col_a271"    />
+        <result property="colA272"    column="col_a272"    />
+        <result property="colA273"    column="col_a273"    />
+        <result property="colA274"    column="col_a274"    />
+        <result property="colA275"    column="col_a275"    />
+        <result property="colA276"    column="col_a276"    />
+        <result property="colA277"    column="col_a277"    />
+        <result property="colA278"    column="col_a278"    />
+        <result property="colA279"    column="col_a279"    />
+        <result property="colA280"    column="col_a280"    />
+        <result property="colA281"    column="col_a281"    />
+        <result property="colA282"    column="col_a282"    />
+        <result property="colA283"    column="col_a283"    />
+        <result property="colA284"    column="col_a284"    />
+        <result property="colA285"    column="col_a285"    />
+        <result property="colA286"    column="col_a286"    />
+        <result property="colA287"    column="col_a287"    />
+        <result property="colA288"    column="col_a288"    />
+        <result property="colA289"    column="col_a289"    />
+        <result property="colA290"    column="col_a290"    />
+        <result property="colA291"    column="col_a291"    />
+        <result property="colA292"    column="col_a292"    />
+        <result property="colA293"    column="col_a293"    />
+        <result property="colA294"    column="col_a294"    />
+        <result property="colA295"    column="col_a295"    />
+        <result property="colA296"    column="col_a296"    />
+        <result property="colA297"    column="col_a297"    />
+        <result property="colA298"    column="col_a298"    />
+        <result property="colA299"    column="col_a299"    />
+        <result property="colA300"    column="col_a300"    />
+        <result property="colA301"    column="col_a301"    />
+        <result property="colA302"    column="col_a302"    />
+        <result property="colA303"    column="col_a303"    />
+        <result property="colA304"    column="col_a304"    />
+        <result property="colA305"    column="col_a305"    />
+        <result property="colA306"    column="col_a306"    />
+        <result property="colA307"    column="col_a307"    />
+        <result property="colA308"    column="col_a308"    />
+        <result property="colA309"    column="col_a309"    />
+        <result property="colA310"    column="col_a310"    />
+        <result property="colA311"    column="col_a311"    />
+        <result property="colA312"    column="col_a312"    />
+        <result property="colA313"    column="col_a313"    />
+        <result property="colA314"    column="col_a314"    />
+        <result property="colA315"    column="col_a315"    />
+        <result property="colA316"    column="col_a316"    />
+        <result property="colA317"    column="col_a317"    />
+        <result property="colA318"    column="col_a318"    />
+        <result property="colA319"    column="col_a319"    />
+        <result property="OT"    column="OT"    />
+    </resultMap>
+
+    <sql id="selectSysLoadVo">
+        select id, date, col_a0, col_a1, col_a2, col_a3, col_a4, col_a5, col_a6, col_a7, col_a8, col_a9, col_a10, col_a11, col_a12, col_a13, col_a14, col_a15, col_a16, col_a17, col_a18, col_a19, col_a20, col_a21, col_a22, col_a23, col_a24, col_a25, col_a26, col_a27, col_a28, col_a29, col_a30, col_a31, col_a32, col_a33, col_a34, col_a35, col_a36, col_a37, col_a38, col_a39, col_a40, col_a41, col_a42, col_a43, col_a44, col_a45, col_a46, col_a47, col_a48, col_a49, col_a50, col_a51, col_a52, col_a53, col_a54, col_a55, col_a56, col_a57, col_a58, col_a59, col_a60, col_a61, col_a62, col_a63, col_a64, col_a65, col_a66, col_a67, col_a68, col_a69, col_a70, col_a71, col_a72, col_a73, col_a74, col_a75, col_a76, col_a77, col_a78, col_a79, col_a80, col_a81, col_a82, col_a83, col_a84, col_a85, col_a86, col_a87, col_a88, col_a89, col_a90, col_a91, col_a92, col_a93, col_a94, col_a95, col_a96, col_a97, col_a98, col_a99, col_a100, col_a101, col_a102, col_a103, col_a104, col_a105, col_a106, col_a107, col_a108, col_a109, col_a110, col_a111, col_a112, col_a113, col_a114, col_a115, col_a116, col_a117, col_a118, col_a119, col_a120, col_a121, col_a122, col_a123, col_a124, col_a125, col_a126, col_a127, col_a128, col_a129, col_a130, col_a131, col_a132, col_a133, col_a134, col_a135, col_a136, col_a137, col_a138, col_a139, col_a140, col_a141, col_a142, col_a143, col_a144, col_a145, col_a146, col_a147, col_a148, col_a149, col_a150, col_a151, col_a152, col_a153, col_a154, col_a155, col_a156, col_a157, col_a158, col_a159, col_a160, col_a161, col_a162, col_a163, col_a164, col_a165, col_a166, col_a167, col_a168, col_a169, col_a170, col_a171, col_a172, col_a173, col_a174, col_a175, col_a176, col_a177, col_a178, col_a179, col_a180, col_a181, col_a182, col_a183, col_a184, col_a185, col_a186, col_a187, col_a188, col_a189, col_a190, col_a191, col_a192, col_a193, col_a194, col_a195, col_a196, col_a197, col_a198, col_a199, col_a200, col_a201, col_a202, col_a203, col_a204, col_a205, col_a206, col_a207, col_a208, col_a209, col_a210, col_a211, col_a212, col_a213, col_a214, col_a215, col_a216, col_a217, col_a218, col_a219, col_a220, col_a221, col_a222, col_a223, col_a224, col_a225, col_a226, col_a227, col_a228, col_a229, col_a230, col_a231, col_a232, col_a233, col_a234, col_a235, col_a236, col_a237, col_a238, col_a239, col_a240, col_a241, col_a242, col_a243, col_a244, col_a245, col_a246, col_a247, col_a248, col_a249, col_a250, col_a251, col_a252, col_a253, col_a254, col_a255, col_a256, col_a257, col_a258, col_a259, col_a260, col_a261, col_a262, col_a263, col_a264, col_a265, col_a266, col_a267, col_a268, col_a269, col_a270, col_a271, col_a272, col_a273, col_a274, col_a275, col_a276, col_a277, col_a278, col_a279, col_a280, col_a281, col_a282, col_a283, col_a284, col_a285, col_a286, col_a287, col_a288, col_a289, col_a290, col_a291, col_a292, col_a293, col_a294, col_a295, col_a296, col_a297, col_a298, col_a299, col_a300, col_a301, col_a302, col_a303, col_a304, col_a305, col_a306, col_a307, col_a308, col_a309, col_a310, col_a311, col_a312, col_a313, col_a314, col_a315, col_a316, col_a317, col_a318, col_a319, OT from sys_load
+    </sql>
+
+    <select id="selectSysLoadList" parameterType="SysLoad" resultMap="SysLoadResult">
+        <include refid="selectSysLoadVo"/>
+        <where>  
+            <if test="date != null  and date != ''"> and date = #{date}</if>
+            <if test="colA0 != null "> and col_a0 = #{colA0}</if>
+            <if test="colA1 != null "> and col_a1 = #{colA1}</if>
+            <if test="colA2 != null "> and col_a2 = #{colA2}</if>
+            <if test="colA3 != null "> and col_a3 = #{colA3}</if>
+            <if test="colA4 != null "> and col_a4 = #{colA4}</if>
+            <if test="colA5 != null "> and col_a5 = #{colA5}</if>
+            <if test="colA6 != null "> and col_a6 = #{colA6}</if>
+            <if test="colA7 != null "> and col_a7 = #{colA7}</if>
+            <if test="colA8 != null "> and col_a8 = #{colA8}</if>
+            <if test="colA9 != null "> and col_a9 = #{colA9}</if>
+            <if test="colA10 != null "> and col_a10 = #{colA10}</if>
+            <if test="colA11 != null "> and col_a11 = #{colA11}</if>
+            <if test="colA12 != null "> and col_a12 = #{colA12}</if>
+            <if test="colA13 != null "> and col_a13 = #{colA13}</if>
+            <if test="colA14 != null "> and col_a14 = #{colA14}</if>
+            <if test="colA15 != null "> and col_a15 = #{colA15}</if>
+            <if test="colA16 != null "> and col_a16 = #{colA16}</if>
+            <if test="colA17 != null "> and col_a17 = #{colA17}</if>
+            <if test="colA18 != null "> and col_a18 = #{colA18}</if>
+            <if test="colA19 != null "> and col_a19 = #{colA19}</if>
+            <if test="colA20 != null "> and col_a20 = #{colA20}</if>
+            <if test="colA21 != null "> and col_a21 = #{colA21}</if>
+            <if test="colA22 != null "> and col_a22 = #{colA22}</if>
+            <if test="colA23 != null "> and col_a23 = #{colA23}</if>
+            <if test="colA24 != null "> and col_a24 = #{colA24}</if>
+            <if test="colA25 != null "> and col_a25 = #{colA25}</if>
+            <if test="colA26 != null "> and col_a26 = #{colA26}</if>
+            <if test="colA27 != null "> and col_a27 = #{colA27}</if>
+            <if test="colA28 != null "> and col_a28 = #{colA28}</if>
+            <if test="colA29 != null "> and col_a29 = #{colA29}</if>
+            <if test="colA30 != null "> and col_a30 = #{colA30}</if>
+            <if test="colA31 != null "> and col_a31 = #{colA31}</if>
+            <if test="colA32 != null "> and col_a32 = #{colA32}</if>
+            <if test="colA33 != null "> and col_a33 = #{colA33}</if>
+            <if test="colA34 != null "> and col_a34 = #{colA34}</if>
+            <if test="colA35 != null "> and col_a35 = #{colA35}</if>
+            <if test="colA36 != null "> and col_a36 = #{colA36}</if>
+            <if test="colA37 != null "> and col_a37 = #{colA37}</if>
+            <if test="colA38 != null "> and col_a38 = #{colA38}</if>
+            <if test="colA39 != null "> and col_a39 = #{colA39}</if>
+            <if test="colA40 != null "> and col_a40 = #{colA40}</if>
+            <if test="colA41 != null "> and col_a41 = #{colA41}</if>
+            <if test="colA42 != null "> and col_a42 = #{colA42}</if>
+            <if test="colA43 != null "> and col_a43 = #{colA43}</if>
+            <if test="colA44 != null "> and col_a44 = #{colA44}</if>
+            <if test="colA45 != null "> and col_a45 = #{colA45}</if>
+            <if test="colA46 != null "> and col_a46 = #{colA46}</if>
+            <if test="colA47 != null "> and col_a47 = #{colA47}</if>
+            <if test="colA48 != null "> and col_a48 = #{colA48}</if>
+            <if test="colA49 != null "> and col_a49 = #{colA49}</if>
+            <if test="colA50 != null "> and col_a50 = #{colA50}</if>
+            <if test="colA51 != null "> and col_a51 = #{colA51}</if>
+            <if test="colA52 != null "> and col_a52 = #{colA52}</if>
+            <if test="colA53 != null "> and col_a53 = #{colA53}</if>
+            <if test="colA54 != null "> and col_a54 = #{colA54}</if>
+            <if test="colA55 != null "> and col_a55 = #{colA55}</if>
+            <if test="colA56 != null "> and col_a56 = #{colA56}</if>
+            <if test="colA57 != null "> and col_a57 = #{colA57}</if>
+            <if test="colA58 != null "> and col_a58 = #{colA58}</if>
+            <if test="colA59 != null "> and col_a59 = #{colA59}</if>
+            <if test="colA60 != null "> and col_a60 = #{colA60}</if>
+            <if test="colA61 != null "> and col_a61 = #{colA61}</if>
+            <if test="colA62 != null "> and col_a62 = #{colA62}</if>
+            <if test="colA63 != null "> and col_a63 = #{colA63}</if>
+            <if test="colA64 != null "> and col_a64 = #{colA64}</if>
+            <if test="colA65 != null "> and col_a65 = #{colA65}</if>
+            <if test="colA66 != null "> and col_a66 = #{colA66}</if>
+            <if test="colA67 != null "> and col_a67 = #{colA67}</if>
+            <if test="colA68 != null "> and col_a68 = #{colA68}</if>
+            <if test="colA69 != null "> and col_a69 = #{colA69}</if>
+            <if test="colA70 != null "> and col_a70 = #{colA70}</if>
+            <if test="colA71 != null "> and col_a71 = #{colA71}</if>
+            <if test="colA72 != null "> and col_a72 = #{colA72}</if>
+            <if test="colA73 != null "> and col_a73 = #{colA73}</if>
+            <if test="colA74 != null "> and col_a74 = #{colA74}</if>
+            <if test="colA75 != null "> and col_a75 = #{colA75}</if>
+            <if test="colA76 != null "> and col_a76 = #{colA76}</if>
+            <if test="colA77 != null "> and col_a77 = #{colA77}</if>
+            <if test="colA78 != null "> and col_a78 = #{colA78}</if>
+            <if test="colA79 != null "> and col_a79 = #{colA79}</if>
+            <if test="colA80 != null "> and col_a80 = #{colA80}</if>
+            <if test="colA81 != null "> and col_a81 = #{colA81}</if>
+            <if test="colA82 != null "> and col_a82 = #{colA82}</if>
+            <if test="colA83 != null "> and col_a83 = #{colA83}</if>
+            <if test="colA84 != null "> and col_a84 = #{colA84}</if>
+            <if test="colA85 != null "> and col_a85 = #{colA85}</if>
+            <if test="colA86 != null "> and col_a86 = #{colA86}</if>
+            <if test="colA87 != null "> and col_a87 = #{colA87}</if>
+            <if test="colA88 != null "> and col_a88 = #{colA88}</if>
+            <if test="colA89 != null "> and col_a89 = #{colA89}</if>
+            <if test="colA90 != null "> and col_a90 = #{colA90}</if>
+            <if test="colA91 != null "> and col_a91 = #{colA91}</if>
+            <if test="colA92 != null "> and col_a92 = #{colA92}</if>
+            <if test="colA93 != null "> and col_a93 = #{colA93}</if>
+            <if test="colA94 != null "> and col_a94 = #{colA94}</if>
+            <if test="colA95 != null "> and col_a95 = #{colA95}</if>
+            <if test="colA96 != null "> and col_a96 = #{colA96}</if>
+            <if test="colA97 != null "> and col_a97 = #{colA97}</if>
+            <if test="colA98 != null "> and col_a98 = #{colA98}</if>
+            <if test="colA99 != null "> and col_a99 = #{colA99}</if>
+            <if test="colA100 != null "> and col_a100 = #{colA100}</if>
+            <if test="colA101 != null "> and col_a101 = #{colA101}</if>
+            <if test="colA102 != null "> and col_a102 = #{colA102}</if>
+            <if test="colA103 != null "> and col_a103 = #{colA103}</if>
+            <if test="colA104 != null "> and col_a104 = #{colA104}</if>
+            <if test="colA105 != null "> and col_a105 = #{colA105}</if>
+            <if test="colA106 != null "> and col_a106 = #{colA106}</if>
+            <if test="colA107 != null "> and col_a107 = #{colA107}</if>
+            <if test="colA108 != null "> and col_a108 = #{colA108}</if>
+            <if test="colA109 != null "> and col_a109 = #{colA109}</if>
+            <if test="colA110 != null "> and col_a110 = #{colA110}</if>
+            <if test="colA111 != null "> and col_a111 = #{colA111}</if>
+            <if test="colA112 != null "> and col_a112 = #{colA112}</if>
+            <if test="colA113 != null "> and col_a113 = #{colA113}</if>
+            <if test="colA114 != null "> and col_a114 = #{colA114}</if>
+            <if test="colA115 != null "> and col_a115 = #{colA115}</if>
+            <if test="colA116 != null "> and col_a116 = #{colA116}</if>
+            <if test="colA117 != null "> and col_a117 = #{colA117}</if>
+            <if test="colA118 != null "> and col_a118 = #{colA118}</if>
+            <if test="colA119 != null "> and col_a119 = #{colA119}</if>
+            <if test="colA120 != null "> and col_a120 = #{colA120}</if>
+            <if test="colA121 != null "> and col_a121 = #{colA121}</if>
+            <if test="colA122 != null "> and col_a122 = #{colA122}</if>
+            <if test="colA123 != null "> and col_a123 = #{colA123}</if>
+            <if test="colA124 != null "> and col_a124 = #{colA124}</if>
+            <if test="colA125 != null "> and col_a125 = #{colA125}</if>
+            <if test="colA126 != null "> and col_a126 = #{colA126}</if>
+            <if test="colA127 != null "> and col_a127 = #{colA127}</if>
+            <if test="colA128 != null "> and col_a128 = #{colA128}</if>
+            <if test="colA129 != null "> and col_a129 = #{colA129}</if>
+            <if test="colA130 != null "> and col_a130 = #{colA130}</if>
+            <if test="colA131 != null "> and col_a131 = #{colA131}</if>
+            <if test="colA132 != null "> and col_a132 = #{colA132}</if>
+            <if test="colA133 != null "> and col_a133 = #{colA133}</if>
+            <if test="colA134 != null "> and col_a134 = #{colA134}</if>
+            <if test="colA135 != null "> and col_a135 = #{colA135}</if>
+            <if test="colA136 != null "> and col_a136 = #{colA136}</if>
+            <if test="colA137 != null "> and col_a137 = #{colA137}</if>
+            <if test="colA138 != null "> and col_a138 = #{colA138}</if>
+            <if test="colA139 != null "> and col_a139 = #{colA139}</if>
+            <if test="colA140 != null "> and col_a140 = #{colA140}</if>
+            <if test="colA141 != null "> and col_a141 = #{colA141}</if>
+            <if test="colA142 != null "> and col_a142 = #{colA142}</if>
+            <if test="colA143 != null "> and col_a143 = #{colA143}</if>
+            <if test="colA144 != null "> and col_a144 = #{colA144}</if>
+            <if test="colA145 != null "> and col_a145 = #{colA145}</if>
+            <if test="colA146 != null "> and col_a146 = #{colA146}</if>
+            <if test="colA147 != null "> and col_a147 = #{colA147}</if>
+            <if test="colA148 != null "> and col_a148 = #{colA148}</if>
+            <if test="colA149 != null "> and col_a149 = #{colA149}</if>
+            <if test="colA150 != null "> and col_a150 = #{colA150}</if>
+            <if test="colA151 != null "> and col_a151 = #{colA151}</if>
+            <if test="colA152 != null "> and col_a152 = #{colA152}</if>
+            <if test="colA153 != null "> and col_a153 = #{colA153}</if>
+            <if test="colA154 != null "> and col_a154 = #{colA154}</if>
+            <if test="colA155 != null "> and col_a155 = #{colA155}</if>
+            <if test="colA156 != null "> and col_a156 = #{colA156}</if>
+            <if test="colA157 != null "> and col_a157 = #{colA157}</if>
+            <if test="colA158 != null "> and col_a158 = #{colA158}</if>
+            <if test="colA159 != null "> and col_a159 = #{colA159}</if>
+            <if test="colA160 != null "> and col_a160 = #{colA160}</if>
+            <if test="colA161 != null "> and col_a161 = #{colA161}</if>
+            <if test="colA162 != null "> and col_a162 = #{colA162}</if>
+            <if test="colA163 != null "> and col_a163 = #{colA163}</if>
+            <if test="colA164 != null "> and col_a164 = #{colA164}</if>
+            <if test="colA165 != null "> and col_a165 = #{colA165}</if>
+            <if test="colA166 != null "> and col_a166 = #{colA166}</if>
+            <if test="colA167 != null "> and col_a167 = #{colA167}</if>
+            <if test="colA168 != null "> and col_a168 = #{colA168}</if>
+            <if test="colA169 != null "> and col_a169 = #{colA169}</if>
+            <if test="colA170 != null "> and col_a170 = #{colA170}</if>
+            <if test="colA171 != null "> and col_a171 = #{colA171}</if>
+            <if test="colA172 != null "> and col_a172 = #{colA172}</if>
+            <if test="colA173 != null "> and col_a173 = #{colA173}</if>
+            <if test="colA174 != null "> and col_a174 = #{colA174}</if>
+            <if test="colA175 != null "> and col_a175 = #{colA175}</if>
+            <if test="colA176 != null "> and col_a176 = #{colA176}</if>
+            <if test="colA177 != null "> and col_a177 = #{colA177}</if>
+            <if test="colA178 != null "> and col_a178 = #{colA178}</if>
+            <if test="colA179 != null "> and col_a179 = #{colA179}</if>
+            <if test="colA180 != null "> and col_a180 = #{colA180}</if>
+            <if test="colA181 != null "> and col_a181 = #{colA181}</if>
+            <if test="colA182 != null "> and col_a182 = #{colA182}</if>
+            <if test="colA183 != null "> and col_a183 = #{colA183}</if>
+            <if test="colA184 != null "> and col_a184 = #{colA184}</if>
+            <if test="colA185 != null "> and col_a185 = #{colA185}</if>
+            <if test="colA186 != null "> and col_a186 = #{colA186}</if>
+            <if test="colA187 != null "> and col_a187 = #{colA187}</if>
+            <if test="colA188 != null "> and col_a188 = #{colA188}</if>
+            <if test="colA189 != null "> and col_a189 = #{colA189}</if>
+            <if test="colA190 != null "> and col_a190 = #{colA190}</if>
+            <if test="colA191 != null "> and col_a191 = #{colA191}</if>
+            <if test="colA192 != null "> and col_a192 = #{colA192}</if>
+            <if test="colA193 != null "> and col_a193 = #{colA193}</if>
+            <if test="colA194 != null "> and col_a194 = #{colA194}</if>
+            <if test="colA195 != null "> and col_a195 = #{colA195}</if>
+            <if test="colA196 != null "> and col_a196 = #{colA196}</if>
+            <if test="colA197 != null "> and col_a197 = #{colA197}</if>
+            <if test="colA198 != null "> and col_a198 = #{colA198}</if>
+            <if test="colA199 != null "> and col_a199 = #{colA199}</if>
+            <if test="colA200 != null "> and col_a200 = #{colA200}</if>
+            <if test="colA201 != null "> and col_a201 = #{colA201}</if>
+            <if test="colA202 != null "> and col_a202 = #{colA202}</if>
+            <if test="colA203 != null "> and col_a203 = #{colA203}</if>
+            <if test="colA204 != null "> and col_a204 = #{colA204}</if>
+            <if test="colA205 != null "> and col_a205 = #{colA205}</if>
+            <if test="colA206 != null "> and col_a206 = #{colA206}</if>
+            <if test="colA207 != null "> and col_a207 = #{colA207}</if>
+            <if test="colA208 != null "> and col_a208 = #{colA208}</if>
+            <if test="colA209 != null "> and col_a209 = #{colA209}</if>
+            <if test="colA210 != null "> and col_a210 = #{colA210}</if>
+            <if test="colA211 != null "> and col_a211 = #{colA211}</if>
+            <if test="colA212 != null "> and col_a212 = #{colA212}</if>
+            <if test="colA213 != null "> and col_a213 = #{colA213}</if>
+            <if test="colA214 != null "> and col_a214 = #{colA214}</if>
+            <if test="colA215 != null "> and col_a215 = #{colA215}</if>
+            <if test="colA216 != null "> and col_a216 = #{colA216}</if>
+            <if test="colA217 != null "> and col_a217 = #{colA217}</if>
+            <if test="colA218 != null "> and col_a218 = #{colA218}</if>
+            <if test="colA219 != null "> and col_a219 = #{colA219}</if>
+            <if test="colA220 != null "> and col_a220 = #{colA220}</if>
+            <if test="colA221 != null "> and col_a221 = #{colA221}</if>
+            <if test="colA222 != null "> and col_a222 = #{colA222}</if>
+            <if test="colA223 != null "> and col_a223 = #{colA223}</if>
+            <if test="colA224 != null "> and col_a224 = #{colA224}</if>
+            <if test="colA225 != null "> and col_a225 = #{colA225}</if>
+            <if test="colA226 != null "> and col_a226 = #{colA226}</if>
+            <if test="colA227 != null "> and col_a227 = #{colA227}</if>
+            <if test="colA228 != null "> and col_a228 = #{colA228}</if>
+            <if test="colA229 != null "> and col_a229 = #{colA229}</if>
+            <if test="colA230 != null "> and col_a230 = #{colA230}</if>
+            <if test="colA231 != null "> and col_a231 = #{colA231}</if>
+            <if test="colA232 != null "> and col_a232 = #{colA232}</if>
+            <if test="colA233 != null "> and col_a233 = #{colA233}</if>
+            <if test="colA234 != null "> and col_a234 = #{colA234}</if>
+            <if test="colA235 != null "> and col_a235 = #{colA235}</if>
+            <if test="colA236 != null "> and col_a236 = #{colA236}</if>
+            <if test="colA237 != null "> and col_a237 = #{colA237}</if>
+            <if test="colA238 != null "> and col_a238 = #{colA238}</if>
+            <if test="colA239 != null "> and col_a239 = #{colA239}</if>
+            <if test="colA240 != null "> and col_a240 = #{colA240}</if>
+            <if test="colA241 != null "> and col_a241 = #{colA241}</if>
+            <if test="colA242 != null "> and col_a242 = #{colA242}</if>
+            <if test="colA243 != null "> and col_a243 = #{colA243}</if>
+            <if test="colA244 != null "> and col_a244 = #{colA244}</if>
+            <if test="colA245 != null "> and col_a245 = #{colA245}</if>
+            <if test="colA246 != null "> and col_a246 = #{colA246}</if>
+            <if test="colA247 != null "> and col_a247 = #{colA247}</if>
+            <if test="colA248 != null "> and col_a248 = #{colA248}</if>
+            <if test="colA249 != null "> and col_a249 = #{colA249}</if>
+            <if test="colA250 != null "> and col_a250 = #{colA250}</if>
+            <if test="colA251 != null "> and col_a251 = #{colA251}</if>
+            <if test="colA252 != null "> and col_a252 = #{colA252}</if>
+            <if test="colA253 != null "> and col_a253 = #{colA253}</if>
+            <if test="colA254 != null "> and col_a254 = #{colA254}</if>
+            <if test="colA255 != null "> and col_a255 = #{colA255}</if>
+            <if test="colA256 != null "> and col_a256 = #{colA256}</if>
+            <if test="colA257 != null "> and col_a257 = #{colA257}</if>
+            <if test="colA258 != null "> and col_a258 = #{colA258}</if>
+            <if test="colA259 != null "> and col_a259 = #{colA259}</if>
+            <if test="colA260 != null "> and col_a260 = #{colA260}</if>
+            <if test="colA261 != null "> and col_a261 = #{colA261}</if>
+            <if test="colA262 != null "> and col_a262 = #{colA262}</if>
+            <if test="colA263 != null "> and col_a263 = #{colA263}</if>
+            <if test="colA264 != null "> and col_a264 = #{colA264}</if>
+            <if test="colA265 != null "> and col_a265 = #{colA265}</if>
+            <if test="colA266 != null "> and col_a266 = #{colA266}</if>
+            <if test="colA267 != null "> and col_a267 = #{colA267}</if>
+            <if test="colA268 != null "> and col_a268 = #{colA268}</if>
+            <if test="colA269 != null "> and col_a269 = #{colA269}</if>
+            <if test="colA270 != null "> and col_a270 = #{colA270}</if>
+            <if test="colA271 != null "> and col_a271 = #{colA271}</if>
+            <if test="colA272 != null "> and col_a272 = #{colA272}</if>
+            <if test="colA273 != null "> and col_a273 = #{colA273}</if>
+            <if test="colA274 != null "> and col_a274 = #{colA274}</if>
+            <if test="colA275 != null "> and col_a275 = #{colA275}</if>
+            <if test="colA276 != null "> and col_a276 = #{colA276}</if>
+            <if test="colA277 != null "> and col_a277 = #{colA277}</if>
+            <if test="colA278 != null "> and col_a278 = #{colA278}</if>
+            <if test="colA279 != null "> and col_a279 = #{colA279}</if>
+            <if test="colA280 != null "> and col_a280 = #{colA280}</if>
+            <if test="colA281 != null "> and col_a281 = #{colA281}</if>
+            <if test="colA282 != null "> and col_a282 = #{colA282}</if>
+            <if test="colA283 != null "> and col_a283 = #{colA283}</if>
+            <if test="colA284 != null "> and col_a284 = #{colA284}</if>
+            <if test="colA285 != null "> and col_a285 = #{colA285}</if>
+            <if test="colA286 != null "> and col_a286 = #{colA286}</if>
+            <if test="colA287 != null "> and col_a287 = #{colA287}</if>
+            <if test="colA288 != null "> and col_a288 = #{colA288}</if>
+            <if test="colA289 != null "> and col_a289 = #{colA289}</if>
+            <if test="colA290 != null "> and col_a290 = #{colA290}</if>
+            <if test="colA291 != null "> and col_a291 = #{colA291}</if>
+            <if test="colA292 != null "> and col_a292 = #{colA292}</if>
+            <if test="colA293 != null "> and col_a293 = #{colA293}</if>
+            <if test="colA294 != null "> and col_a294 = #{colA294}</if>
+            <if test="colA295 != null "> and col_a295 = #{colA295}</if>
+            <if test="colA296 != null "> and col_a296 = #{colA296}</if>
+            <if test="colA297 != null "> and col_a297 = #{colA297}</if>
+            <if test="colA298 != null "> and col_a298 = #{colA298}</if>
+            <if test="colA299 != null "> and col_a299 = #{colA299}</if>
+            <if test="colA300 != null "> and col_a300 = #{colA300}</if>
+            <if test="colA301 != null "> and col_a301 = #{colA301}</if>
+            <if test="colA302 != null "> and col_a302 = #{colA302}</if>
+            <if test="colA303 != null "> and col_a303 = #{colA303}</if>
+            <if test="colA304 != null "> and col_a304 = #{colA304}</if>
+            <if test="colA305 != null "> and col_a305 = #{colA305}</if>
+            <if test="colA306 != null "> and col_a306 = #{colA306}</if>
+            <if test="colA307 != null "> and col_a307 = #{colA307}</if>
+            <if test="colA308 != null "> and col_a308 = #{colA308}</if>
+            <if test="colA309 != null "> and col_a309 = #{colA309}</if>
+            <if test="colA310 != null "> and col_a310 = #{colA310}</if>
+            <if test="colA311 != null "> and col_a311 = #{colA311}</if>
+            <if test="colA312 != null "> and col_a312 = #{colA312}</if>
+            <if test="colA313 != null "> and col_a313 = #{colA313}</if>
+            <if test="colA314 != null "> and col_a314 = #{colA314}</if>
+            <if test="colA315 != null "> and col_a315 = #{colA315}</if>
+            <if test="colA316 != null "> and col_a316 = #{colA316}</if>
+            <if test="colA317 != null "> and col_a317 = #{colA317}</if>
+            <if test="colA318 != null "> and col_a318 = #{colA318}</if>
+            <if test="colA319 != null "> and col_a319 = #{colA319}</if>
+            <if test="OT != null "> and OT = #{OT}</if>
+        </where>
+    </select>
+    
+    <select id="selectSysLoadById" parameterType="Integer" resultMap="SysLoadResult">
+        <include refid="selectSysLoadVo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertSysLoad" parameterType="SysLoad" useGeneratedKeys="true" keyProperty="id">
+        insert into sys_load
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="date != null">date,</if>
+            <if test="colA0 != null">col_a0,</if>
+            <if test="colA1 != null">col_a1,</if>
+            <if test="colA2 != null">col_a2,</if>
+            <if test="colA3 != null">col_a3,</if>
+            <if test="colA4 != null">col_a4,</if>
+            <if test="colA5 != null">col_a5,</if>
+            <if test="colA6 != null">col_a6,</if>
+            <if test="colA7 != null">col_a7,</if>
+            <if test="colA8 != null">col_a8,</if>
+            <if test="colA9 != null">col_a9,</if>
+            <if test="colA10 != null">col_a10,</if>
+            <if test="colA11 != null">col_a11,</if>
+            <if test="colA12 != null">col_a12,</if>
+            <if test="colA13 != null">col_a13,</if>
+            <if test="colA14 != null">col_a14,</if>
+            <if test="colA15 != null">col_a15,</if>
+            <if test="colA16 != null">col_a16,</if>
+            <if test="colA17 != null">col_a17,</if>
+            <if test="colA18 != null">col_a18,</if>
+            <if test="colA19 != null">col_a19,</if>
+            <if test="colA20 != null">col_a20,</if>
+            <if test="colA21 != null">col_a21,</if>
+            <if test="colA22 != null">col_a22,</if>
+            <if test="colA23 != null">col_a23,</if>
+            <if test="colA24 != null">col_a24,</if>
+            <if test="colA25 != null">col_a25,</if>
+            <if test="colA26 != null">col_a26,</if>
+            <if test="colA27 != null">col_a27,</if>
+            <if test="colA28 != null">col_a28,</if>
+            <if test="colA29 != null">col_a29,</if>
+            <if test="colA30 != null">col_a30,</if>
+            <if test="colA31 != null">col_a31,</if>
+            <if test="colA32 != null">col_a32,</if>
+            <if test="colA33 != null">col_a33,</if>
+            <if test="colA34 != null">col_a34,</if>
+            <if test="colA35 != null">col_a35,</if>
+            <if test="colA36 != null">col_a36,</if>
+            <if test="colA37 != null">col_a37,</if>
+            <if test="colA38 != null">col_a38,</if>
+            <if test="colA39 != null">col_a39,</if>
+            <if test="colA40 != null">col_a40,</if>
+            <if test="colA41 != null">col_a41,</if>
+            <if test="colA42 != null">col_a42,</if>
+            <if test="colA43 != null">col_a43,</if>
+            <if test="colA44 != null">col_a44,</if>
+            <if test="colA45 != null">col_a45,</if>
+            <if test="colA46 != null">col_a46,</if>
+            <if test="colA47 != null">col_a47,</if>
+            <if test="colA48 != null">col_a48,</if>
+            <if test="colA49 != null">col_a49,</if>
+            <if test="colA50 != null">col_a50,</if>
+            <if test="colA51 != null">col_a51,</if>
+            <if test="colA52 != null">col_a52,</if>
+            <if test="colA53 != null">col_a53,</if>
+            <if test="colA54 != null">col_a54,</if>
+            <if test="colA55 != null">col_a55,</if>
+            <if test="colA56 != null">col_a56,</if>
+            <if test="colA57 != null">col_a57,</if>
+            <if test="colA58 != null">col_a58,</if>
+            <if test="colA59 != null">col_a59,</if>
+            <if test="colA60 != null">col_a60,</if>
+            <if test="colA61 != null">col_a61,</if>
+            <if test="colA62 != null">col_a62,</if>
+            <if test="colA63 != null">col_a63,</if>
+            <if test="colA64 != null">col_a64,</if>
+            <if test="colA65 != null">col_a65,</if>
+            <if test="colA66 != null">col_a66,</if>
+            <if test="colA67 != null">col_a67,</if>
+            <if test="colA68 != null">col_a68,</if>
+            <if test="colA69 != null">col_a69,</if>
+            <if test="colA70 != null">col_a70,</if>
+            <if test="colA71 != null">col_a71,</if>
+            <if test="colA72 != null">col_a72,</if>
+            <if test="colA73 != null">col_a73,</if>
+            <if test="colA74 != null">col_a74,</if>
+            <if test="colA75 != null">col_a75,</if>
+            <if test="colA76 != null">col_a76,</if>
+            <if test="colA77 != null">col_a77,</if>
+            <if test="colA78 != null">col_a78,</if>
+            <if test="colA79 != null">col_a79,</if>
+            <if test="colA80 != null">col_a80,</if>
+            <if test="colA81 != null">col_a81,</if>
+            <if test="colA82 != null">col_a82,</if>
+            <if test="colA83 != null">col_a83,</if>
+            <if test="colA84 != null">col_a84,</if>
+            <if test="colA85 != null">col_a85,</if>
+            <if test="colA86 != null">col_a86,</if>
+            <if test="colA87 != null">col_a87,</if>
+            <if test="colA88 != null">col_a88,</if>
+            <if test="colA89 != null">col_a89,</if>
+            <if test="colA90 != null">col_a90,</if>
+            <if test="colA91 != null">col_a91,</if>
+            <if test="colA92 != null">col_a92,</if>
+            <if test="colA93 != null">col_a93,</if>
+            <if test="colA94 != null">col_a94,</if>
+            <if test="colA95 != null">col_a95,</if>
+            <if test="colA96 != null">col_a96,</if>
+            <if test="colA97 != null">col_a97,</if>
+            <if test="colA98 != null">col_a98,</if>
+            <if test="colA99 != null">col_a99,</if>
+            <if test="colA100 != null">col_a100,</if>
+            <if test="colA101 != null">col_a101,</if>
+            <if test="colA102 != null">col_a102,</if>
+            <if test="colA103 != null">col_a103,</if>
+            <if test="colA104 != null">col_a104,</if>
+            <if test="colA105 != null">col_a105,</if>
+            <if test="colA106 != null">col_a106,</if>
+            <if test="colA107 != null">col_a107,</if>
+            <if test="colA108 != null">col_a108,</if>
+            <if test="colA109 != null">col_a109,</if>
+            <if test="colA110 != null">col_a110,</if>
+            <if test="colA111 != null">col_a111,</if>
+            <if test="colA112 != null">col_a112,</if>
+            <if test="colA113 != null">col_a113,</if>
+            <if test="colA114 != null">col_a114,</if>
+            <if test="colA115 != null">col_a115,</if>
+            <if test="colA116 != null">col_a116,</if>
+            <if test="colA117 != null">col_a117,</if>
+            <if test="colA118 != null">col_a118,</if>
+            <if test="colA119 != null">col_a119,</if>
+            <if test="colA120 != null">col_a120,</if>
+            <if test="colA121 != null">col_a121,</if>
+            <if test="colA122 != null">col_a122,</if>
+            <if test="colA123 != null">col_a123,</if>
+            <if test="colA124 != null">col_a124,</if>
+            <if test="colA125 != null">col_a125,</if>
+            <if test="colA126 != null">col_a126,</if>
+            <if test="colA127 != null">col_a127,</if>
+            <if test="colA128 != null">col_a128,</if>
+            <if test="colA129 != null">col_a129,</if>
+            <if test="colA130 != null">col_a130,</if>
+            <if test="colA131 != null">col_a131,</if>
+            <if test="colA132 != null">col_a132,</if>
+            <if test="colA133 != null">col_a133,</if>
+            <if test="colA134 != null">col_a134,</if>
+            <if test="colA135 != null">col_a135,</if>
+            <if test="colA136 != null">col_a136,</if>
+            <if test="colA137 != null">col_a137,</if>
+            <if test="colA138 != null">col_a138,</if>
+            <if test="colA139 != null">col_a139,</if>
+            <if test="colA140 != null">col_a140,</if>
+            <if test="colA141 != null">col_a141,</if>
+            <if test="colA142 != null">col_a142,</if>
+            <if test="colA143 != null">col_a143,</if>
+            <if test="colA144 != null">col_a144,</if>
+            <if test="colA145 != null">col_a145,</if>
+            <if test="colA146 != null">col_a146,</if>
+            <if test="colA147 != null">col_a147,</if>
+            <if test="colA148 != null">col_a148,</if>
+            <if test="colA149 != null">col_a149,</if>
+            <if test="colA150 != null">col_a150,</if>
+            <if test="colA151 != null">col_a151,</if>
+            <if test="colA152 != null">col_a152,</if>
+            <if test="colA153 != null">col_a153,</if>
+            <if test="colA154 != null">col_a154,</if>
+            <if test="colA155 != null">col_a155,</if>
+            <if test="colA156 != null">col_a156,</if>
+            <if test="colA157 != null">col_a157,</if>
+            <if test="colA158 != null">col_a158,</if>
+            <if test="colA159 != null">col_a159,</if>
+            <if test="colA160 != null">col_a160,</if>
+            <if test="colA161 != null">col_a161,</if>
+            <if test="colA162 != null">col_a162,</if>
+            <if test="colA163 != null">col_a163,</if>
+            <if test="colA164 != null">col_a164,</if>
+            <if test="colA165 != null">col_a165,</if>
+            <if test="colA166 != null">col_a166,</if>
+            <if test="colA167 != null">col_a167,</if>
+            <if test="colA168 != null">col_a168,</if>
+            <if test="colA169 != null">col_a169,</if>
+            <if test="colA170 != null">col_a170,</if>
+            <if test="colA171 != null">col_a171,</if>
+            <if test="colA172 != null">col_a172,</if>
+            <if test="colA173 != null">col_a173,</if>
+            <if test="colA174 != null">col_a174,</if>
+            <if test="colA175 != null">col_a175,</if>
+            <if test="colA176 != null">col_a176,</if>
+            <if test="colA177 != null">col_a177,</if>
+            <if test="colA178 != null">col_a178,</if>
+            <if test="colA179 != null">col_a179,</if>
+            <if test="colA180 != null">col_a180,</if>
+            <if test="colA181 != null">col_a181,</if>
+            <if test="colA182 != null">col_a182,</if>
+            <if test="colA183 != null">col_a183,</if>
+            <if test="colA184 != null">col_a184,</if>
+            <if test="colA185 != null">col_a185,</if>
+            <if test="colA186 != null">col_a186,</if>
+            <if test="colA187 != null">col_a187,</if>
+            <if test="colA188 != null">col_a188,</if>
+            <if test="colA189 != null">col_a189,</if>
+            <if test="colA190 != null">col_a190,</if>
+            <if test="colA191 != null">col_a191,</if>
+            <if test="colA192 != null">col_a192,</if>
+            <if test="colA193 != null">col_a193,</if>
+            <if test="colA194 != null">col_a194,</if>
+            <if test="colA195 != null">col_a195,</if>
+            <if test="colA196 != null">col_a196,</if>
+            <if test="colA197 != null">col_a197,</if>
+            <if test="colA198 != null">col_a198,</if>
+            <if test="colA199 != null">col_a199,</if>
+            <if test="colA200 != null">col_a200,</if>
+            <if test="colA201 != null">col_a201,</if>
+            <if test="colA202 != null">col_a202,</if>
+            <if test="colA203 != null">col_a203,</if>
+            <if test="colA204 != null">col_a204,</if>
+            <if test="colA205 != null">col_a205,</if>
+            <if test="colA206 != null">col_a206,</if>
+            <if test="colA207 != null">col_a207,</if>
+            <if test="colA208 != null">col_a208,</if>
+            <if test="colA209 != null">col_a209,</if>
+            <if test="colA210 != null">col_a210,</if>
+            <if test="colA211 != null">col_a211,</if>
+            <if test="colA212 != null">col_a212,</if>
+            <if test="colA213 != null">col_a213,</if>
+            <if test="colA214 != null">col_a214,</if>
+            <if test="colA215 != null">col_a215,</if>
+            <if test="colA216 != null">col_a216,</if>
+            <if test="colA217 != null">col_a217,</if>
+            <if test="colA218 != null">col_a218,</if>
+            <if test="colA219 != null">col_a219,</if>
+            <if test="colA220 != null">col_a220,</if>
+            <if test="colA221 != null">col_a221,</if>
+            <if test="colA222 != null">col_a222,</if>
+            <if test="colA223 != null">col_a223,</if>
+            <if test="colA224 != null">col_a224,</if>
+            <if test="colA225 != null">col_a225,</if>
+            <if test="colA226 != null">col_a226,</if>
+            <if test="colA227 != null">col_a227,</if>
+            <if test="colA228 != null">col_a228,</if>
+            <if test="colA229 != null">col_a229,</if>
+            <if test="colA230 != null">col_a230,</if>
+            <if test="colA231 != null">col_a231,</if>
+            <if test="colA232 != null">col_a232,</if>
+            <if test="colA233 != null">col_a233,</if>
+            <if test="colA234 != null">col_a234,</if>
+            <if test="colA235 != null">col_a235,</if>
+            <if test="colA236 != null">col_a236,</if>
+            <if test="colA237 != null">col_a237,</if>
+            <if test="colA238 != null">col_a238,</if>
+            <if test="colA239 != null">col_a239,</if>
+            <if test="colA240 != null">col_a240,</if>
+            <if test="colA241 != null">col_a241,</if>
+            <if test="colA242 != null">col_a242,</if>
+            <if test="colA243 != null">col_a243,</if>
+            <if test="colA244 != null">col_a244,</if>
+            <if test="colA245 != null">col_a245,</if>
+            <if test="colA246 != null">col_a246,</if>
+            <if test="colA247 != null">col_a247,</if>
+            <if test="colA248 != null">col_a248,</if>
+            <if test="colA249 != null">col_a249,</if>
+            <if test="colA250 != null">col_a250,</if>
+            <if test="colA251 != null">col_a251,</if>
+            <if test="colA252 != null">col_a252,</if>
+            <if test="colA253 != null">col_a253,</if>
+            <if test="colA254 != null">col_a254,</if>
+            <if test="colA255 != null">col_a255,</if>
+            <if test="colA256 != null">col_a256,</if>
+            <if test="colA257 != null">col_a257,</if>
+            <if test="colA258 != null">col_a258,</if>
+            <if test="colA259 != null">col_a259,</if>
+            <if test="colA260 != null">col_a260,</if>
+            <if test="colA261 != null">col_a261,</if>
+            <if test="colA262 != null">col_a262,</if>
+            <if test="colA263 != null">col_a263,</if>
+            <if test="colA264 != null">col_a264,</if>
+            <if test="colA265 != null">col_a265,</if>
+            <if test="colA266 != null">col_a266,</if>
+            <if test="colA267 != null">col_a267,</if>
+            <if test="colA268 != null">col_a268,</if>
+            <if test="colA269 != null">col_a269,</if>
+            <if test="colA270 != null">col_a270,</if>
+            <if test="colA271 != null">col_a271,</if>
+            <if test="colA272 != null">col_a272,</if>
+            <if test="colA273 != null">col_a273,</if>
+            <if test="colA274 != null">col_a274,</if>
+            <if test="colA275 != null">col_a275,</if>
+            <if test="colA276 != null">col_a276,</if>
+            <if test="colA277 != null">col_a277,</if>
+            <if test="colA278 != null">col_a278,</if>
+            <if test="colA279 != null">col_a279,</if>
+            <if test="colA280 != null">col_a280,</if>
+            <if test="colA281 != null">col_a281,</if>
+            <if test="colA282 != null">col_a282,</if>
+            <if test="colA283 != null">col_a283,</if>
+            <if test="colA284 != null">col_a284,</if>
+            <if test="colA285 != null">col_a285,</if>
+            <if test="colA286 != null">col_a286,</if>
+            <if test="colA287 != null">col_a287,</if>
+            <if test="colA288 != null">col_a288,</if>
+            <if test="colA289 != null">col_a289,</if>
+            <if test="colA290 != null">col_a290,</if>
+            <if test="colA291 != null">col_a291,</if>
+            <if test="colA292 != null">col_a292,</if>
+            <if test="colA293 != null">col_a293,</if>
+            <if test="colA294 != null">col_a294,</if>
+            <if test="colA295 != null">col_a295,</if>
+            <if test="colA296 != null">col_a296,</if>
+            <if test="colA297 != null">col_a297,</if>
+            <if test="colA298 != null">col_a298,</if>
+            <if test="colA299 != null">col_a299,</if>
+            <if test="colA300 != null">col_a300,</if>
+            <if test="colA301 != null">col_a301,</if>
+            <if test="colA302 != null">col_a302,</if>
+            <if test="colA303 != null">col_a303,</if>
+            <if test="colA304 != null">col_a304,</if>
+            <if test="colA305 != null">col_a305,</if>
+            <if test="colA306 != null">col_a306,</if>
+            <if test="colA307 != null">col_a307,</if>
+            <if test="colA308 != null">col_a308,</if>
+            <if test="colA309 != null">col_a309,</if>
+            <if test="colA310 != null">col_a310,</if>
+            <if test="colA311 != null">col_a311,</if>
+            <if test="colA312 != null">col_a312,</if>
+            <if test="colA313 != null">col_a313,</if>
+            <if test="colA314 != null">col_a314,</if>
+            <if test="colA315 != null">col_a315,</if>
+            <if test="colA316 != null">col_a316,</if>
+            <if test="colA317 != null">col_a317,</if>
+            <if test="colA318 != null">col_a318,</if>
+            <if test="colA319 != null">col_a319,</if>
+            <if test="OT != null">OT,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="date != null">#{date},</if>
+            <if test="colA0 != null">#{colA0},</if>
+            <if test="colA1 != null">#{colA1},</if>
+            <if test="colA2 != null">#{colA2},</if>
+            <if test="colA3 != null">#{colA3},</if>
+            <if test="colA4 != null">#{colA4},</if>
+            <if test="colA5 != null">#{colA5},</if>
+            <if test="colA6 != null">#{colA6},</if>
+            <if test="colA7 != null">#{colA7},</if>
+            <if test="colA8 != null">#{colA8},</if>
+            <if test="colA9 != null">#{colA9},</if>
+            <if test="colA10 != null">#{colA10},</if>
+            <if test="colA11 != null">#{colA11},</if>
+            <if test="colA12 != null">#{colA12},</if>
+            <if test="colA13 != null">#{colA13},</if>
+            <if test="colA14 != null">#{colA14},</if>
+            <if test="colA15 != null">#{colA15},</if>
+            <if test="colA16 != null">#{colA16},</if>
+            <if test="colA17 != null">#{colA17},</if>
+            <if test="colA18 != null">#{colA18},</if>
+            <if test="colA19 != null">#{colA19},</if>
+            <if test="colA20 != null">#{colA20},</if>
+            <if test="colA21 != null">#{colA21},</if>
+            <if test="colA22 != null">#{colA22},</if>
+            <if test="colA23 != null">#{colA23},</if>
+            <if test="colA24 != null">#{colA24},</if>
+            <if test="colA25 != null">#{colA25},</if>
+            <if test="colA26 != null">#{colA26},</if>
+            <if test="colA27 != null">#{colA27},</if>
+            <if test="colA28 != null">#{colA28},</if>
+            <if test="colA29 != null">#{colA29},</if>
+            <if test="colA30 != null">#{colA30},</if>
+            <if test="colA31 != null">#{colA31},</if>
+            <if test="colA32 != null">#{colA32},</if>
+            <if test="colA33 != null">#{colA33},</if>
+            <if test="colA34 != null">#{colA34},</if>
+            <if test="colA35 != null">#{colA35},</if>
+            <if test="colA36 != null">#{colA36},</if>
+            <if test="colA37 != null">#{colA37},</if>
+            <if test="colA38 != null">#{colA38},</if>
+            <if test="colA39 != null">#{colA39},</if>
+            <if test="colA40 != null">#{colA40},</if>
+            <if test="colA41 != null">#{colA41},</if>
+            <if test="colA42 != null">#{colA42},</if>
+            <if test="colA43 != null">#{colA43},</if>
+            <if test="colA44 != null">#{colA44},</if>
+            <if test="colA45 != null">#{colA45},</if>
+            <if test="colA46 != null">#{colA46},</if>
+            <if test="colA47 != null">#{colA47},</if>
+            <if test="colA48 != null">#{colA48},</if>
+            <if test="colA49 != null">#{colA49},</if>
+            <if test="colA50 != null">#{colA50},</if>
+            <if test="colA51 != null">#{colA51},</if>
+            <if test="colA52 != null">#{colA52},</if>
+            <if test="colA53 != null">#{colA53},</if>
+            <if test="colA54 != null">#{colA54},</if>
+            <if test="colA55 != null">#{colA55},</if>
+            <if test="colA56 != null">#{colA56},</if>
+            <if test="colA57 != null">#{colA57},</if>
+            <if test="colA58 != null">#{colA58},</if>
+            <if test="colA59 != null">#{colA59},</if>
+            <if test="colA60 != null">#{colA60},</if>
+            <if test="colA61 != null">#{colA61},</if>
+            <if test="colA62 != null">#{colA62},</if>
+            <if test="colA63 != null">#{colA63},</if>
+            <if test="colA64 != null">#{colA64},</if>
+            <if test="colA65 != null">#{colA65},</if>
+            <if test="colA66 != null">#{colA66},</if>
+            <if test="colA67 != null">#{colA67},</if>
+            <if test="colA68 != null">#{colA68},</if>
+            <if test="colA69 != null">#{colA69},</if>
+            <if test="colA70 != null">#{colA70},</if>
+            <if test="colA71 != null">#{colA71},</if>
+            <if test="colA72 != null">#{colA72},</if>
+            <if test="colA73 != null">#{colA73},</if>
+            <if test="colA74 != null">#{colA74},</if>
+            <if test="colA75 != null">#{colA75},</if>
+            <if test="colA76 != null">#{colA76},</if>
+            <if test="colA77 != null">#{colA77},</if>
+            <if test="colA78 != null">#{colA78},</if>
+            <if test="colA79 != null">#{colA79},</if>
+            <if test="colA80 != null">#{colA80},</if>
+            <if test="colA81 != null">#{colA81},</if>
+            <if test="colA82 != null">#{colA82},</if>
+            <if test="colA83 != null">#{colA83},</if>
+            <if test="colA84 != null">#{colA84},</if>
+            <if test="colA85 != null">#{colA85},</if>
+            <if test="colA86 != null">#{colA86},</if>
+            <if test="colA87 != null">#{colA87},</if>
+            <if test="colA88 != null">#{colA88},</if>
+            <if test="colA89 != null">#{colA89},</if>
+            <if test="colA90 != null">#{colA90},</if>
+            <if test="colA91 != null">#{colA91},</if>
+            <if test="colA92 != null">#{colA92},</if>
+            <if test="colA93 != null">#{colA93},</if>
+            <if test="colA94 != null">#{colA94},</if>
+            <if test="colA95 != null">#{colA95},</if>
+            <if test="colA96 != null">#{colA96},</if>
+            <if test="colA97 != null">#{colA97},</if>
+            <if test="colA98 != null">#{colA98},</if>
+            <if test="colA99 != null">#{colA99},</if>
+            <if test="colA100 != null">#{colA100},</if>
+            <if test="colA101 != null">#{colA101},</if>
+            <if test="colA102 != null">#{colA102},</if>
+            <if test="colA103 != null">#{colA103},</if>
+            <if test="colA104 != null">#{colA104},</if>
+            <if test="colA105 != null">#{colA105},</if>
+            <if test="colA106 != null">#{colA106},</if>
+            <if test="colA107 != null">#{colA107},</if>
+            <if test="colA108 != null">#{colA108},</if>
+            <if test="colA109 != null">#{colA109},</if>
+            <if test="colA110 != null">#{colA110},</if>
+            <if test="colA111 != null">#{colA111},</if>
+            <if test="colA112 != null">#{colA112},</if>
+            <if test="colA113 != null">#{colA113},</if>
+            <if test="colA114 != null">#{colA114},</if>
+            <if test="colA115 != null">#{colA115},</if>
+            <if test="colA116 != null">#{colA116},</if>
+            <if test="colA117 != null">#{colA117},</if>
+            <if test="colA118 != null">#{colA118},</if>
+            <if test="colA119 != null">#{colA119},</if>
+            <if test="colA120 != null">#{colA120},</if>
+            <if test="colA121 != null">#{colA121},</if>
+            <if test="colA122 != null">#{colA122},</if>
+            <if test="colA123 != null">#{colA123},</if>
+            <if test="colA124 != null">#{colA124},</if>
+            <if test="colA125 != null">#{colA125},</if>
+            <if test="colA126 != null">#{colA126},</if>
+            <if test="colA127 != null">#{colA127},</if>
+            <if test="colA128 != null">#{colA128},</if>
+            <if test="colA129 != null">#{colA129},</if>
+            <if test="colA130 != null">#{colA130},</if>
+            <if test="colA131 != null">#{colA131},</if>
+            <if test="colA132 != null">#{colA132},</if>
+            <if test="colA133 != null">#{colA133},</if>
+            <if test="colA134 != null">#{colA134},</if>
+            <if test="colA135 != null">#{colA135},</if>
+            <if test="colA136 != null">#{colA136},</if>
+            <if test="colA137 != null">#{colA137},</if>
+            <if test="colA138 != null">#{colA138},</if>
+            <if test="colA139 != null">#{colA139},</if>
+            <if test="colA140 != null">#{colA140},</if>
+            <if test="colA141 != null">#{colA141},</if>
+            <if test="colA142 != null">#{colA142},</if>
+            <if test="colA143 != null">#{colA143},</if>
+            <if test="colA144 != null">#{colA144},</if>
+            <if test="colA145 != null">#{colA145},</if>
+            <if test="colA146 != null">#{colA146},</if>
+            <if test="colA147 != null">#{colA147},</if>
+            <if test="colA148 != null">#{colA148},</if>
+            <if test="colA149 != null">#{colA149},</if>
+            <if test="colA150 != null">#{colA150},</if>
+            <if test="colA151 != null">#{colA151},</if>
+            <if test="colA152 != null">#{colA152},</if>
+            <if test="colA153 != null">#{colA153},</if>
+            <if test="colA154 != null">#{colA154},</if>
+            <if test="colA155 != null">#{colA155},</if>
+            <if test="colA156 != null">#{colA156},</if>
+            <if test="colA157 != null">#{colA157},</if>
+            <if test="colA158 != null">#{colA158},</if>
+            <if test="colA159 != null">#{colA159},</if>
+            <if test="colA160 != null">#{colA160},</if>
+            <if test="colA161 != null">#{colA161},</if>
+            <if test="colA162 != null">#{colA162},</if>
+            <if test="colA163 != null">#{colA163},</if>
+            <if test="colA164 != null">#{colA164},</if>
+            <if test="colA165 != null">#{colA165},</if>
+            <if test="colA166 != null">#{colA166},</if>
+            <if test="colA167 != null">#{colA167},</if>
+            <if test="colA168 != null">#{colA168},</if>
+            <if test="colA169 != null">#{colA169},</if>
+            <if test="colA170 != null">#{colA170},</if>
+            <if test="colA171 != null">#{colA171},</if>
+            <if test="colA172 != null">#{colA172},</if>
+            <if test="colA173 != null">#{colA173},</if>
+            <if test="colA174 != null">#{colA174},</if>
+            <if test="colA175 != null">#{colA175},</if>
+            <if test="colA176 != null">#{colA176},</if>
+            <if test="colA177 != null">#{colA177},</if>
+            <if test="colA178 != null">#{colA178},</if>
+            <if test="colA179 != null">#{colA179},</if>
+            <if test="colA180 != null">#{colA180},</if>
+            <if test="colA181 != null">#{colA181},</if>
+            <if test="colA182 != null">#{colA182},</if>
+            <if test="colA183 != null">#{colA183},</if>
+            <if test="colA184 != null">#{colA184},</if>
+            <if test="colA185 != null">#{colA185},</if>
+            <if test="colA186 != null">#{colA186},</if>
+            <if test="colA187 != null">#{colA187},</if>
+            <if test="colA188 != null">#{colA188},</if>
+            <if test="colA189 != null">#{colA189},</if>
+            <if test="colA190 != null">#{colA190},</if>
+            <if test="colA191 != null">#{colA191},</if>
+            <if test="colA192 != null">#{colA192},</if>
+            <if test="colA193 != null">#{colA193},</if>
+            <if test="colA194 != null">#{colA194},</if>
+            <if test="colA195 != null">#{colA195},</if>
+            <if test="colA196 != null">#{colA196},</if>
+            <if test="colA197 != null">#{colA197},</if>
+            <if test="colA198 != null">#{colA198},</if>
+            <if test="colA199 != null">#{colA199},</if>
+            <if test="colA200 != null">#{colA200},</if>
+            <if test="colA201 != null">#{colA201},</if>
+            <if test="colA202 != null">#{colA202},</if>
+            <if test="colA203 != null">#{colA203},</if>
+            <if test="colA204 != null">#{colA204},</if>
+            <if test="colA205 != null">#{colA205},</if>
+            <if test="colA206 != null">#{colA206},</if>
+            <if test="colA207 != null">#{colA207},</if>
+            <if test="colA208 != null">#{colA208},</if>
+            <if test="colA209 != null">#{colA209},</if>
+            <if test="colA210 != null">#{colA210},</if>
+            <if test="colA211 != null">#{colA211},</if>
+            <if test="colA212 != null">#{colA212},</if>
+            <if test="colA213 != null">#{colA213},</if>
+            <if test="colA214 != null">#{colA214},</if>
+            <if test="colA215 != null">#{colA215},</if>
+            <if test="colA216 != null">#{colA216},</if>
+            <if test="colA217 != null">#{colA217},</if>
+            <if test="colA218 != null">#{colA218},</if>
+            <if test="colA219 != null">#{colA219},</if>
+            <if test="colA220 != null">#{colA220},</if>
+            <if test="colA221 != null">#{colA221},</if>
+            <if test="colA222 != null">#{colA222},</if>
+            <if test="colA223 != null">#{colA223},</if>
+            <if test="colA224 != null">#{colA224},</if>
+            <if test="colA225 != null">#{colA225},</if>
+            <if test="colA226 != null">#{colA226},</if>
+            <if test="colA227 != null">#{colA227},</if>
+            <if test="colA228 != null">#{colA228},</if>
+            <if test="colA229 != null">#{colA229},</if>
+            <if test="colA230 != null">#{colA230},</if>
+            <if test="colA231 != null">#{colA231},</if>
+            <if test="colA232 != null">#{colA232},</if>
+            <if test="colA233 != null">#{colA233},</if>
+            <if test="colA234 != null">#{colA234},</if>
+            <if test="colA235 != null">#{colA235},</if>
+            <if test="colA236 != null">#{colA236},</if>
+            <if test="colA237 != null">#{colA237},</if>
+            <if test="colA238 != null">#{colA238},</if>
+            <if test="colA239 != null">#{colA239},</if>
+            <if test="colA240 != null">#{colA240},</if>
+            <if test="colA241 != null">#{colA241},</if>
+            <if test="colA242 != null">#{colA242},</if>
+            <if test="colA243 != null">#{colA243},</if>
+            <if test="colA244 != null">#{colA244},</if>
+            <if test="colA245 != null">#{colA245},</if>
+            <if test="colA246 != null">#{colA246},</if>
+            <if test="colA247 != null">#{colA247},</if>
+            <if test="colA248 != null">#{colA248},</if>
+            <if test="colA249 != null">#{colA249},</if>
+            <if test="colA250 != null">#{colA250},</if>
+            <if test="colA251 != null">#{colA251},</if>
+            <if test="colA252 != null">#{colA252},</if>
+            <if test="colA253 != null">#{colA253},</if>
+            <if test="colA254 != null">#{colA254},</if>
+            <if test="colA255 != null">#{colA255},</if>
+            <if test="colA256 != null">#{colA256},</if>
+            <if test="colA257 != null">#{colA257},</if>
+            <if test="colA258 != null">#{colA258},</if>
+            <if test="colA259 != null">#{colA259},</if>
+            <if test="colA260 != null">#{colA260},</if>
+            <if test="colA261 != null">#{colA261},</if>
+            <if test="colA262 != null">#{colA262},</if>
+            <if test="colA263 != null">#{colA263},</if>
+            <if test="colA264 != null">#{colA264},</if>
+            <if test="colA265 != null">#{colA265},</if>
+            <if test="colA266 != null">#{colA266},</if>
+            <if test="colA267 != null">#{colA267},</if>
+            <if test="colA268 != null">#{colA268},</if>
+            <if test="colA269 != null">#{colA269},</if>
+            <if test="colA270 != null">#{colA270},</if>
+            <if test="colA271 != null">#{colA271},</if>
+            <if test="colA272 != null">#{colA272},</if>
+            <if test="colA273 != null">#{colA273},</if>
+            <if test="colA274 != null">#{colA274},</if>
+            <if test="colA275 != null">#{colA275},</if>
+            <if test="colA276 != null">#{colA276},</if>
+            <if test="colA277 != null">#{colA277},</if>
+            <if test="colA278 != null">#{colA278},</if>
+            <if test="colA279 != null">#{colA279},</if>
+            <if test="colA280 != null">#{colA280},</if>
+            <if test="colA281 != null">#{colA281},</if>
+            <if test="colA282 != null">#{colA282},</if>
+            <if test="colA283 != null">#{colA283},</if>
+            <if test="colA284 != null">#{colA284},</if>
+            <if test="colA285 != null">#{colA285},</if>
+            <if test="colA286 != null">#{colA286},</if>
+            <if test="colA287 != null">#{colA287},</if>
+            <if test="colA288 != null">#{colA288},</if>
+            <if test="colA289 != null">#{colA289},</if>
+            <if test="colA290 != null">#{colA290},</if>
+            <if test="colA291 != null">#{colA291},</if>
+            <if test="colA292 != null">#{colA292},</if>
+            <if test="colA293 != null">#{colA293},</if>
+            <if test="colA294 != null">#{colA294},</if>
+            <if test="colA295 != null">#{colA295},</if>
+            <if test="colA296 != null">#{colA296},</if>
+            <if test="colA297 != null">#{colA297},</if>
+            <if test="colA298 != null">#{colA298},</if>
+            <if test="colA299 != null">#{colA299},</if>
+            <if test="colA300 != null">#{colA300},</if>
+            <if test="colA301 != null">#{colA301},</if>
+            <if test="colA302 != null">#{colA302},</if>
+            <if test="colA303 != null">#{colA303},</if>
+            <if test="colA304 != null">#{colA304},</if>
+            <if test="colA305 != null">#{colA305},</if>
+            <if test="colA306 != null">#{colA306},</if>
+            <if test="colA307 != null">#{colA307},</if>
+            <if test="colA308 != null">#{colA308},</if>
+            <if test="colA309 != null">#{colA309},</if>
+            <if test="colA310 != null">#{colA310},</if>
+            <if test="colA311 != null">#{colA311},</if>
+            <if test="colA312 != null">#{colA312},</if>
+            <if test="colA313 != null">#{colA313},</if>
+            <if test="colA314 != null">#{colA314},</if>
+            <if test="colA315 != null">#{colA315},</if>
+            <if test="colA316 != null">#{colA316},</if>
+            <if test="colA317 != null">#{colA317},</if>
+            <if test="colA318 != null">#{colA318},</if>
+            <if test="colA319 != null">#{colA319},</if>
+            <if test="OT != null">#{OT},</if>
+         </trim>
+    </insert>
+
+    <update id="updateSysLoad" parameterType="SysLoad">
+        update sys_load
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="date != null">date = #{date},</if>
+            <if test="colA0 != null">col_a0 = #{colA0},</if>
+            <if test="colA1 != null">col_a1 = #{colA1},</if>
+            <if test="colA2 != null">col_a2 = #{colA2},</if>
+            <if test="colA3 != null">col_a3 = #{colA3},</if>
+            <if test="colA4 != null">col_a4 = #{colA4},</if>
+            <if test="colA5 != null">col_a5 = #{colA5},</if>
+            <if test="colA6 != null">col_a6 = #{colA6},</if>
+            <if test="colA7 != null">col_a7 = #{colA7},</if>
+            <if test="colA8 != null">col_a8 = #{colA8},</if>
+            <if test="colA9 != null">col_a9 = #{colA9},</if>
+            <if test="colA10 != null">col_a10 = #{colA10},</if>
+            <if test="colA11 != null">col_a11 = #{colA11},</if>
+            <if test="colA12 != null">col_a12 = #{colA12},</if>
+            <if test="colA13 != null">col_a13 = #{colA13},</if>
+            <if test="colA14 != null">col_a14 = #{colA14},</if>
+            <if test="colA15 != null">col_a15 = #{colA15},</if>
+            <if test="colA16 != null">col_a16 = #{colA16},</if>
+            <if test="colA17 != null">col_a17 = #{colA17},</if>
+            <if test="colA18 != null">col_a18 = #{colA18},</if>
+            <if test="colA19 != null">col_a19 = #{colA19},</if>
+            <if test="colA20 != null">col_a20 = #{colA20},</if>
+            <if test="colA21 != null">col_a21 = #{colA21},</if>
+            <if test="colA22 != null">col_a22 = #{colA22},</if>
+            <if test="colA23 != null">col_a23 = #{colA23},</if>
+            <if test="colA24 != null">col_a24 = #{colA24},</if>
+            <if test="colA25 != null">col_a25 = #{colA25},</if>
+            <if test="colA26 != null">col_a26 = #{colA26},</if>
+            <if test="colA27 != null">col_a27 = #{colA27},</if>
+            <if test="colA28 != null">col_a28 = #{colA28},</if>
+            <if test="colA29 != null">col_a29 = #{colA29},</if>
+            <if test="colA30 != null">col_a30 = #{colA30},</if>
+            <if test="colA31 != null">col_a31 = #{colA31},</if>
+            <if test="colA32 != null">col_a32 = #{colA32},</if>
+            <if test="colA33 != null">col_a33 = #{colA33},</if>
+            <if test="colA34 != null">col_a34 = #{colA34},</if>
+            <if test="colA35 != null">col_a35 = #{colA35},</if>
+            <if test="colA36 != null">col_a36 = #{colA36},</if>
+            <if test="colA37 != null">col_a37 = #{colA37},</if>
+            <if test="colA38 != null">col_a38 = #{colA38},</if>
+            <if test="colA39 != null">col_a39 = #{colA39},</if>
+            <if test="colA40 != null">col_a40 = #{colA40},</if>
+            <if test="colA41 != null">col_a41 = #{colA41},</if>
+            <if test="colA42 != null">col_a42 = #{colA42},</if>
+            <if test="colA43 != null">col_a43 = #{colA43},</if>
+            <if test="colA44 != null">col_a44 = #{colA44},</if>
+            <if test="colA45 != null">col_a45 = #{colA45},</if>
+            <if test="colA46 != null">col_a46 = #{colA46},</if>
+            <if test="colA47 != null">col_a47 = #{colA47},</if>
+            <if test="colA48 != null">col_a48 = #{colA48},</if>
+            <if test="colA49 != null">col_a49 = #{colA49},</if>
+            <if test="colA50 != null">col_a50 = #{colA50},</if>
+            <if test="colA51 != null">col_a51 = #{colA51},</if>
+            <if test="colA52 != null">col_a52 = #{colA52},</if>
+            <if test="colA53 != null">col_a53 = #{colA53},</if>
+            <if test="colA54 != null">col_a54 = #{colA54},</if>
+            <if test="colA55 != null">col_a55 = #{colA55},</if>
+            <if test="colA56 != null">col_a56 = #{colA56},</if>
+            <if test="colA57 != null">col_a57 = #{colA57},</if>
+            <if test="colA58 != null">col_a58 = #{colA58},</if>
+            <if test="colA59 != null">col_a59 = #{colA59},</if>
+            <if test="colA60 != null">col_a60 = #{colA60},</if>
+            <if test="colA61 != null">col_a61 = #{colA61},</if>
+            <if test="colA62 != null">col_a62 = #{colA62},</if>
+            <if test="colA63 != null">col_a63 = #{colA63},</if>
+            <if test="colA64 != null">col_a64 = #{colA64},</if>
+            <if test="colA65 != null">col_a65 = #{colA65},</if>
+            <if test="colA66 != null">col_a66 = #{colA66},</if>
+            <if test="colA67 != null">col_a67 = #{colA67},</if>
+            <if test="colA68 != null">col_a68 = #{colA68},</if>
+            <if test="colA69 != null">col_a69 = #{colA69},</if>
+            <if test="colA70 != null">col_a70 = #{colA70},</if>
+            <if test="colA71 != null">col_a71 = #{colA71},</if>
+            <if test="colA72 != null">col_a72 = #{colA72},</if>
+            <if test="colA73 != null">col_a73 = #{colA73},</if>
+            <if test="colA74 != null">col_a74 = #{colA74},</if>
+            <if test="colA75 != null">col_a75 = #{colA75},</if>
+            <if test="colA76 != null">col_a76 = #{colA76},</if>
+            <if test="colA77 != null">col_a77 = #{colA77},</if>
+            <if test="colA78 != null">col_a78 = #{colA78},</if>
+            <if test="colA79 != null">col_a79 = #{colA79},</if>
+            <if test="colA80 != null">col_a80 = #{colA80},</if>
+            <if test="colA81 != null">col_a81 = #{colA81},</if>
+            <if test="colA82 != null">col_a82 = #{colA82},</if>
+            <if test="colA83 != null">col_a83 = #{colA83},</if>
+            <if test="colA84 != null">col_a84 = #{colA84},</if>
+            <if test="colA85 != null">col_a85 = #{colA85},</if>
+            <if test="colA86 != null">col_a86 = #{colA86},</if>
+            <if test="colA87 != null">col_a87 = #{colA87},</if>
+            <if test="colA88 != null">col_a88 = #{colA88},</if>
+            <if test="colA89 != null">col_a89 = #{colA89},</if>
+            <if test="colA90 != null">col_a90 = #{colA90},</if>
+            <if test="colA91 != null">col_a91 = #{colA91},</if>
+            <if test="colA92 != null">col_a92 = #{colA92},</if>
+            <if test="colA93 != null">col_a93 = #{colA93},</if>
+            <if test="colA94 != null">col_a94 = #{colA94},</if>
+            <if test="colA95 != null">col_a95 = #{colA95},</if>
+            <if test="colA96 != null">col_a96 = #{colA96},</if>
+            <if test="colA97 != null">col_a97 = #{colA97},</if>
+            <if test="colA98 != null">col_a98 = #{colA98},</if>
+            <if test="colA99 != null">col_a99 = #{colA99},</if>
+            <if test="colA100 != null">col_a100 = #{colA100},</if>
+            <if test="colA101 != null">col_a101 = #{colA101},</if>
+            <if test="colA102 != null">col_a102 = #{colA102},</if>
+            <if test="colA103 != null">col_a103 = #{colA103},</if>
+            <if test="colA104 != null">col_a104 = #{colA104},</if>
+            <if test="colA105 != null">col_a105 = #{colA105},</if>
+            <if test="colA106 != null">col_a106 = #{colA106},</if>
+            <if test="colA107 != null">col_a107 = #{colA107},</if>
+            <if test="colA108 != null">col_a108 = #{colA108},</if>
+            <if test="colA109 != null">col_a109 = #{colA109},</if>
+            <if test="colA110 != null">col_a110 = #{colA110},</if>
+            <if test="colA111 != null">col_a111 = #{colA111},</if>
+            <if test="colA112 != null">col_a112 = #{colA112},</if>
+            <if test="colA113 != null">col_a113 = #{colA113},</if>
+            <if test="colA114 != null">col_a114 = #{colA114},</if>
+            <if test="colA115 != null">col_a115 = #{colA115},</if>
+            <if test="colA116 != null">col_a116 = #{colA116},</if>
+            <if test="colA117 != null">col_a117 = #{colA117},</if>
+            <if test="colA118 != null">col_a118 = #{colA118},</if>
+            <if test="colA119 != null">col_a119 = #{colA119},</if>
+            <if test="colA120 != null">col_a120 = #{colA120},</if>
+            <if test="colA121 != null">col_a121 = #{colA121},</if>
+            <if test="colA122 != null">col_a122 = #{colA122},</if>
+            <if test="colA123 != null">col_a123 = #{colA123},</if>
+            <if test="colA124 != null">col_a124 = #{colA124},</if>
+            <if test="colA125 != null">col_a125 = #{colA125},</if>
+            <if test="colA126 != null">col_a126 = #{colA126},</if>
+            <if test="colA127 != null">col_a127 = #{colA127},</if>
+            <if test="colA128 != null">col_a128 = #{colA128},</if>
+            <if test="colA129 != null">col_a129 = #{colA129},</if>
+            <if test="colA130 != null">col_a130 = #{colA130},</if>
+            <if test="colA131 != null">col_a131 = #{colA131},</if>
+            <if test="colA132 != null">col_a132 = #{colA132},</if>
+            <if test="colA133 != null">col_a133 = #{colA133},</if>
+            <if test="colA134 != null">col_a134 = #{colA134},</if>
+            <if test="colA135 != null">col_a135 = #{colA135},</if>
+            <if test="colA136 != null">col_a136 = #{colA136},</if>
+            <if test="colA137 != null">col_a137 = #{colA137},</if>
+            <if test="colA138 != null">col_a138 = #{colA138},</if>
+            <if test="colA139 != null">col_a139 = #{colA139},</if>
+            <if test="colA140 != null">col_a140 = #{colA140},</if>
+            <if test="colA141 != null">col_a141 = #{colA141},</if>
+            <if test="colA142 != null">col_a142 = #{colA142},</if>
+            <if test="colA143 != null">col_a143 = #{colA143},</if>
+            <if test="colA144 != null">col_a144 = #{colA144},</if>
+            <if test="colA145 != null">col_a145 = #{colA145},</if>
+            <if test="colA146 != null">col_a146 = #{colA146},</if>
+            <if test="colA147 != null">col_a147 = #{colA147},</if>
+            <if test="colA148 != null">col_a148 = #{colA148},</if>
+            <if test="colA149 != null">col_a149 = #{colA149},</if>
+            <if test="colA150 != null">col_a150 = #{colA150},</if>
+            <if test="colA151 != null">col_a151 = #{colA151},</if>
+            <if test="colA152 != null">col_a152 = #{colA152},</if>
+            <if test="colA153 != null">col_a153 = #{colA153},</if>
+            <if test="colA154 != null">col_a154 = #{colA154},</if>
+            <if test="colA155 != null">col_a155 = #{colA155},</if>
+            <if test="colA156 != null">col_a156 = #{colA156},</if>
+            <if test="colA157 != null">col_a157 = #{colA157},</if>
+            <if test="colA158 != null">col_a158 = #{colA158},</if>
+            <if test="colA159 != null">col_a159 = #{colA159},</if>
+            <if test="colA160 != null">col_a160 = #{colA160},</if>
+            <if test="colA161 != null">col_a161 = #{colA161},</if>
+            <if test="colA162 != null">col_a162 = #{colA162},</if>
+            <if test="colA163 != null">col_a163 = #{colA163},</if>
+            <if test="colA164 != null">col_a164 = #{colA164},</if>
+            <if test="colA165 != null">col_a165 = #{colA165},</if>
+            <if test="colA166 != null">col_a166 = #{colA166},</if>
+            <if test="colA167 != null">col_a167 = #{colA167},</if>
+            <if test="colA168 != null">col_a168 = #{colA168},</if>
+            <if test="colA169 != null">col_a169 = #{colA169},</if>
+            <if test="colA170 != null">col_a170 = #{colA170},</if>
+            <if test="colA171 != null">col_a171 = #{colA171},</if>
+            <if test="colA172 != null">col_a172 = #{colA172},</if>
+            <if test="colA173 != null">col_a173 = #{colA173},</if>
+            <if test="colA174 != null">col_a174 = #{colA174},</if>
+            <if test="colA175 != null">col_a175 = #{colA175},</if>
+            <if test="colA176 != null">col_a176 = #{colA176},</if>
+            <if test="colA177 != null">col_a177 = #{colA177},</if>
+            <if test="colA178 != null">col_a178 = #{colA178},</if>
+            <if test="colA179 != null">col_a179 = #{colA179},</if>
+            <if test="colA180 != null">col_a180 = #{colA180},</if>
+            <if test="colA181 != null">col_a181 = #{colA181},</if>
+            <if test="colA182 != null">col_a182 = #{colA182},</if>
+            <if test="colA183 != null">col_a183 = #{colA183},</if>
+            <if test="colA184 != null">col_a184 = #{colA184},</if>
+            <if test="colA185 != null">col_a185 = #{colA185},</if>
+            <if test="colA186 != null">col_a186 = #{colA186},</if>
+            <if test="colA187 != null">col_a187 = #{colA187},</if>
+            <if test="colA188 != null">col_a188 = #{colA188},</if>
+            <if test="colA189 != null">col_a189 = #{colA189},</if>
+            <if test="colA190 != null">col_a190 = #{colA190},</if>
+            <if test="colA191 != null">col_a191 = #{colA191},</if>
+            <if test="colA192 != null">col_a192 = #{colA192},</if>
+            <if test="colA193 != null">col_a193 = #{colA193},</if>
+            <if test="colA194 != null">col_a194 = #{colA194},</if>
+            <if test="colA195 != null">col_a195 = #{colA195},</if>
+            <if test="colA196 != null">col_a196 = #{colA196},</if>
+            <if test="colA197 != null">col_a197 = #{colA197},</if>
+            <if test="colA198 != null">col_a198 = #{colA198},</if>
+            <if test="colA199 != null">col_a199 = #{colA199},</if>
+            <if test="colA200 != null">col_a200 = #{colA200},</if>
+            <if test="colA201 != null">col_a201 = #{colA201},</if>
+            <if test="colA202 != null">col_a202 = #{colA202},</if>
+            <if test="colA203 != null">col_a203 = #{colA203},</if>
+            <if test="colA204 != null">col_a204 = #{colA204},</if>
+            <if test="colA205 != null">col_a205 = #{colA205},</if>
+            <if test="colA206 != null">col_a206 = #{colA206},</if>
+            <if test="colA207 != null">col_a207 = #{colA207},</if>
+            <if test="colA208 != null">col_a208 = #{colA208},</if>
+            <if test="colA209 != null">col_a209 = #{colA209},</if>
+            <if test="colA210 != null">col_a210 = #{colA210},</if>
+            <if test="colA211 != null">col_a211 = #{colA211},</if>
+            <if test="colA212 != null">col_a212 = #{colA212},</if>
+            <if test="colA213 != null">col_a213 = #{colA213},</if>
+            <if test="colA214 != null">col_a214 = #{colA214},</if>
+            <if test="colA215 != null">col_a215 = #{colA215},</if>
+            <if test="colA216 != null">col_a216 = #{colA216},</if>
+            <if test="colA217 != null">col_a217 = #{colA217},</if>
+            <if test="colA218 != null">col_a218 = #{colA218},</if>
+            <if test="colA219 != null">col_a219 = #{colA219},</if>
+            <if test="colA220 != null">col_a220 = #{colA220},</if>
+            <if test="colA221 != null">col_a221 = #{colA221},</if>
+            <if test="colA222 != null">col_a222 = #{colA222},</if>
+            <if test="colA223 != null">col_a223 = #{colA223},</if>
+            <if test="colA224 != null">col_a224 = #{colA224},</if>
+            <if test="colA225 != null">col_a225 = #{colA225},</if>
+            <if test="colA226 != null">col_a226 = #{colA226},</if>
+            <if test="colA227 != null">col_a227 = #{colA227},</if>
+            <if test="colA228 != null">col_a228 = #{colA228},</if>
+            <if test="colA229 != null">col_a229 = #{colA229},</if>
+            <if test="colA230 != null">col_a230 = #{colA230},</if>
+            <if test="colA231 != null">col_a231 = #{colA231},</if>
+            <if test="colA232 != null">col_a232 = #{colA232},</if>
+            <if test="colA233 != null">col_a233 = #{colA233},</if>
+            <if test="colA234 != null">col_a234 = #{colA234},</if>
+            <if test="colA235 != null">col_a235 = #{colA235},</if>
+            <if test="colA236 != null">col_a236 = #{colA236},</if>
+            <if test="colA237 != null">col_a237 = #{colA237},</if>
+            <if test="colA238 != null">col_a238 = #{colA238},</if>
+            <if test="colA239 != null">col_a239 = #{colA239},</if>
+            <if test="colA240 != null">col_a240 = #{colA240},</if>
+            <if test="colA241 != null">col_a241 = #{colA241},</if>
+            <if test="colA242 != null">col_a242 = #{colA242},</if>
+            <if test="colA243 != null">col_a243 = #{colA243},</if>
+            <if test="colA244 != null">col_a244 = #{colA244},</if>
+            <if test="colA245 != null">col_a245 = #{colA245},</if>
+            <if test="colA246 != null">col_a246 = #{colA246},</if>
+            <if test="colA247 != null">col_a247 = #{colA247},</if>
+            <if test="colA248 != null">col_a248 = #{colA248},</if>
+            <if test="colA249 != null">col_a249 = #{colA249},</if>
+            <if test="colA250 != null">col_a250 = #{colA250},</if>
+            <if test="colA251 != null">col_a251 = #{colA251},</if>
+            <if test="colA252 != null">col_a252 = #{colA252},</if>
+            <if test="colA253 != null">col_a253 = #{colA253},</if>
+            <if test="colA254 != null">col_a254 = #{colA254},</if>
+            <if test="colA255 != null">col_a255 = #{colA255},</if>
+            <if test="colA256 != null">col_a256 = #{colA256},</if>
+            <if test="colA257 != null">col_a257 = #{colA257},</if>
+            <if test="colA258 != null">col_a258 = #{colA258},</if>
+            <if test="colA259 != null">col_a259 = #{colA259},</if>
+            <if test="colA260 != null">col_a260 = #{colA260},</if>
+            <if test="colA261 != null">col_a261 = #{colA261},</if>
+            <if test="colA262 != null">col_a262 = #{colA262},</if>
+            <if test="colA263 != null">col_a263 = #{colA263},</if>
+            <if test="colA264 != null">col_a264 = #{colA264},</if>
+            <if test="colA265 != null">col_a265 = #{colA265},</if>
+            <if test="colA266 != null">col_a266 = #{colA266},</if>
+            <if test="colA267 != null">col_a267 = #{colA267},</if>
+            <if test="colA268 != null">col_a268 = #{colA268},</if>
+            <if test="colA269 != null">col_a269 = #{colA269},</if>
+            <if test="colA270 != null">col_a270 = #{colA270},</if>
+            <if test="colA271 != null">col_a271 = #{colA271},</if>
+            <if test="colA272 != null">col_a272 = #{colA272},</if>
+            <if test="colA273 != null">col_a273 = #{colA273},</if>
+            <if test="colA274 != null">col_a274 = #{colA274},</if>
+            <if test="colA275 != null">col_a275 = #{colA275},</if>
+            <if test="colA276 != null">col_a276 = #{colA276},</if>
+            <if test="colA277 != null">col_a277 = #{colA277},</if>
+            <if test="colA278 != null">col_a278 = #{colA278},</if>
+            <if test="colA279 != null">col_a279 = #{colA279},</if>
+            <if test="colA280 != null">col_a280 = #{colA280},</if>
+            <if test="colA281 != null">col_a281 = #{colA281},</if>
+            <if test="colA282 != null">col_a282 = #{colA282},</if>
+            <if test="colA283 != null">col_a283 = #{colA283},</if>
+            <if test="colA284 != null">col_a284 = #{colA284},</if>
+            <if test="colA285 != null">col_a285 = #{colA285},</if>
+            <if test="colA286 != null">col_a286 = #{colA286},</if>
+            <if test="colA287 != null">col_a287 = #{colA287},</if>
+            <if test="colA288 != null">col_a288 = #{colA288},</if>
+            <if test="colA289 != null">col_a289 = #{colA289},</if>
+            <if test="colA290 != null">col_a290 = #{colA290},</if>
+            <if test="colA291 != null">col_a291 = #{colA291},</if>
+            <if test="colA292 != null">col_a292 = #{colA292},</if>
+            <if test="colA293 != null">col_a293 = #{colA293},</if>
+            <if test="colA294 != null">col_a294 = #{colA294},</if>
+            <if test="colA295 != null">col_a295 = #{colA295},</if>
+            <if test="colA296 != null">col_a296 = #{colA296},</if>
+            <if test="colA297 != null">col_a297 = #{colA297},</if>
+            <if test="colA298 != null">col_a298 = #{colA298},</if>
+            <if test="colA299 != null">col_a299 = #{colA299},</if>
+            <if test="colA300 != null">col_a300 = #{colA300},</if>
+            <if test="colA301 != null">col_a301 = #{colA301},</if>
+            <if test="colA302 != null">col_a302 = #{colA302},</if>
+            <if test="colA303 != null">col_a303 = #{colA303},</if>
+            <if test="colA304 != null">col_a304 = #{colA304},</if>
+            <if test="colA305 != null">col_a305 = #{colA305},</if>
+            <if test="colA306 != null">col_a306 = #{colA306},</if>
+            <if test="colA307 != null">col_a307 = #{colA307},</if>
+            <if test="colA308 != null">col_a308 = #{colA308},</if>
+            <if test="colA309 != null">col_a309 = #{colA309},</if>
+            <if test="colA310 != null">col_a310 = #{colA310},</if>
+            <if test="colA311 != null">col_a311 = #{colA311},</if>
+            <if test="colA312 != null">col_a312 = #{colA312},</if>
+            <if test="colA313 != null">col_a313 = #{colA313},</if>
+            <if test="colA314 != null">col_a314 = #{colA314},</if>
+            <if test="colA315 != null">col_a315 = #{colA315},</if>
+            <if test="colA316 != null">col_a316 = #{colA316},</if>
+            <if test="colA317 != null">col_a317 = #{colA317},</if>
+            <if test="colA318 != null">col_a318 = #{colA318},</if>
+            <if test="colA319 != null">col_a319 = #{colA319},</if>
+            <if test="OT != null">OT = #{OT},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteSysLoadById" parameterType="Integer">
+        delete from sys_load where id = #{id}
+    </delete>
+
+    <delete id="deleteSysLoadByIds" parameterType="String">
+        delete from sys_load where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

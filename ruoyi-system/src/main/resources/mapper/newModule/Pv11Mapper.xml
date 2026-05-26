@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.Pv11Mapper">
+    
+    <resultMap type="Pv11" id="Pv11Result">
+        <result property="id"    column="id"    />
+        <result property="number"    column="number"    />
+    </resultMap>
+
+    <sql id="selectPv11Vo">
+        select id, number from pv_1_1
+    </sql>
+
+    <select id="selectPv11List" parameterType="Pv11" resultMap="Pv11Result">
+        <include refid="selectPv11Vo"/>
+        <where>  
+            <if test="number != null "> and number = #{number}</if>
+        </where>
+    </select>
+    
+    <select id="selectPv11ById" parameterType="Integer" resultMap="Pv11Result">
+        <include refid="selectPv11Vo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertPv11" parameterType="Pv11" useGeneratedKeys="true" keyProperty="id">
+        insert into pv_1_1
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="number != null">number,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="number != null">#{number},</if>
+         </trim>
+    </insert>
+
+    <update id="updatePv11" parameterType="Pv11">
+        update pv_1_1
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="number != null">number = #{number},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deletePv11ById" parameterType="Integer">
+        delete from pv_1_1 where id = #{id}
+    </delete>
+
+    <delete id="deletePv11ByIds" parameterType="String">
+        delete from pv_1_1 where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

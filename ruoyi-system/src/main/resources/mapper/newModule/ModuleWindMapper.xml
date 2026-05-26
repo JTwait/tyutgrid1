@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.ModuleWindMapper">
+    
+    <resultMap type="ModuleWind" id="ModuleWindResult">
+        <result property="id"    column="id"    />
+        <result property="date"    column="date"    />
+        <result property="wind1"    column="wind1"    />
+        <result property="wind2"    column="wind2"    />
+    </resultMap>
+
+    <sql id="selectModuleWindVo">
+        select id, date, wind1, wind2 from module_wind
+    </sql>
+
+    <select id="selectModuleWindList" parameterType="ModuleWind" resultMap="ModuleWindResult">
+        <include refid="selectModuleWindVo"/>
+        <where>  
+            <if test="date != null  and date != ''"> and date = #{date}</if>
+            <if test="wind1 != null "> and wind1 = #{wind1}</if>
+            <if test="wind2 != null "> and wind2 = #{wind2}</if>
+        </where>
+    </select>
+    
+    <select id="selectModuleWindById" parameterType="Integer" resultMap="ModuleWindResult">
+        <include refid="selectModuleWindVo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertModuleWind" parameterType="ModuleWind" useGeneratedKeys="true" keyProperty="id">
+        insert into module_wind
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="date != null">date,</if>
+            <if test="wind1 != null">wind1,</if>
+            <if test="wind2 != null">wind2,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="date != null">#{date},</if>
+            <if test="wind1 != null">#{wind1},</if>
+            <if test="wind2 != null">#{wind2},</if>
+         </trim>
+    </insert>
+
+    <update id="updateModuleWind" parameterType="ModuleWind">
+        update module_wind
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="date != null">date = #{date},</if>
+            <if test="wind1 != null">wind1 = #{wind1},</if>
+            <if test="wind2 != null">wind2 = #{wind2},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteModuleWindById" parameterType="Integer">
+        delete from module_wind where id = #{id}
+    </delete>
+
+    <delete id="deleteModuleWindByIds" parameterType="String">
+        delete from module_wind where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

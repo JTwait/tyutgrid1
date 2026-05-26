@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.ModuleLoadMapper">
+    
+    <resultMap type="ModuleLoad" id="ModuleLoadResult">
+        <result property="id"    column="id"    />
+        <result property="date"    column="date"    />
+        <result property="load0"    column="load0"    />
+        <result property="load2"    column="load2"    />
+        <result property="load3"    column="load3"    />
+        <result property="load6"    column="load6"    />
+        <result property="load7"    column="load7"    />
+        <result property="load8"    column="load8"    />
+        <result property="load11"    column="load11"    />
+        <result property="load14"    column="load14"    />
+        <result property="load15"    column="load15"    />
+        <result property="load17"    column="load17"    />
+        <result property="load19"    column="load19"    />
+        <result property="load20"    column="load20"    />
+        <result property="load22"    column="load22"    />
+        <result property="load23"    column="load23"    />
+        <result property="load24"    column="load24"    />
+        <result property="load25"    column="load25"    />
+        <result property="load26"    column="load26"    />
+        <result property="load27"    column="load27"    />
+        <result property="load28"    column="load28"    />
+        <result property="load30"    column="load30"    />
+        <result property="load38"    column="load38"    />
+    </resultMap>
+
+    <sql id="selectModuleLoadVo">
+        select id, date, load0, load2, load3, load6, load7, load8, load11, load14, load15, load17, load19, load20, load22, load23, load24, load25, load26, load27, load28, load30, load38 from module_load
+    </sql>
+
+    <select id="selectModuleLoadList" parameterType="ModuleLoad" resultMap="ModuleLoadResult">
+        <include refid="selectModuleLoadVo"/>
+        <where>  
+            <if test="date != null  and date != ''"> and date = #{date}</if>
+            <if test="load0 != null "> and load0 = #{load0}</if>
+            <if test="load2 != null "> and load2 = #{load2}</if>
+            <if test="load3 != null "> and load3 = #{load3}</if>
+            <if test="load6 != null "> and load6 = #{load6}</if>
+            <if test="load7 != null "> and load7 = #{load7}</if>
+            <if test="load8 != null "> and load8 = #{load8}</if>
+            <if test="load11 != null "> and load11 = #{load11}</if>
+            <if test="load14 != null "> and load14 = #{load14}</if>
+            <if test="load15 != null "> and load15 = #{load15}</if>
+            <if test="load17 != null "> and load17 = #{load17}</if>
+            <if test="load19 != null "> and load19 = #{load19}</if>
+            <if test="load20 != null "> and load20 = #{load20}</if>
+            <if test="load22 != null "> and load22 = #{load22}</if>
+            <if test="load23 != null "> and load23 = #{load23}</if>
+            <if test="load24 != null "> and load24 = #{load24}</if>
+            <if test="load25 != null "> and load25 = #{load25}</if>
+            <if test="load26 != null "> and load26 = #{load26}</if>
+            <if test="load27 != null "> and load27 = #{load27}</if>
+            <if test="load28 != null "> and load28 = #{load28}</if>
+            <if test="load30 != null "> and load30 = #{load30}</if>
+            <if test="load38 != null "> and load38 = #{load38}</if>
+        </where>
+    </select>
+    
+    <select id="selectModuleLoadById" parameterType="Integer" resultMap="ModuleLoadResult">
+        <include refid="selectModuleLoadVo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertModuleLoad" parameterType="ModuleLoad" useGeneratedKeys="true" keyProperty="id">
+        insert into module_load
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="date != null">date,</if>
+            <if test="load0 != null">load0,</if>
+            <if test="load2 != null">load2,</if>
+            <if test="load3 != null">load3,</if>
+            <if test="load6 != null">load6,</if>
+            <if test="load7 != null">load7,</if>
+            <if test="load8 != null">load8,</if>
+            <if test="load11 != null">load11,</if>
+            <if test="load14 != null">load14,</if>
+            <if test="load15 != null">load15,</if>
+            <if test="load17 != null">load17,</if>
+            <if test="load19 != null">load19,</if>
+            <if test="load20 != null">load20,</if>
+            <if test="load22 != null">load22,</if>
+            <if test="load23 != null">load23,</if>
+            <if test="load24 != null">load24,</if>
+            <if test="load25 != null">load25,</if>
+            <if test="load26 != null">load26,</if>
+            <if test="load27 != null">load27,</if>
+            <if test="load28 != null">load28,</if>
+            <if test="load30 != null">load30,</if>
+            <if test="load38 != null">load38,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="date != null">#{date},</if>
+            <if test="load0 != null">#{load0},</if>
+            <if test="load2 != null">#{load2},</if>
+            <if test="load3 != null">#{load3},</if>
+            <if test="load6 != null">#{load6},</if>
+            <if test="load7 != null">#{load7},</if>
+            <if test="load8 != null">#{load8},</if>
+            <if test="load11 != null">#{load11},</if>
+            <if test="load14 != null">#{load14},</if>
+            <if test="load15 != null">#{load15},</if>
+            <if test="load17 != null">#{load17},</if>
+            <if test="load19 != null">#{load19},</if>
+            <if test="load20 != null">#{load20},</if>
+            <if test="load22 != null">#{load22},</if>
+            <if test="load23 != null">#{load23},</if>
+            <if test="load24 != null">#{load24},</if>
+            <if test="load25 != null">#{load25},</if>
+            <if test="load26 != null">#{load26},</if>
+            <if test="load27 != null">#{load27},</if>
+            <if test="load28 != null">#{load28},</if>
+            <if test="load30 != null">#{load30},</if>
+            <if test="load38 != null">#{load38},</if>
+         </trim>
+    </insert>
+
+    <update id="updateModuleLoad" parameterType="ModuleLoad">
+        update module_load
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="date != null">date = #{date},</if>
+            <if test="load0 != null">load0 = #{load0},</if>
+            <if test="load2 != null">load2 = #{load2},</if>
+            <if test="load3 != null">load3 = #{load3},</if>
+            <if test="load6 != null">load6 = #{load6},</if>
+            <if test="load7 != null">load7 = #{load7},</if>
+            <if test="load8 != null">load8 = #{load8},</if>
+            <if test="load11 != null">load11 = #{load11},</if>
+            <if test="load14 != null">load14 = #{load14},</if>
+            <if test="load15 != null">load15 = #{load15},</if>
+            <if test="load17 != null">load17 = #{load17},</if>
+            <if test="load19 != null">load19 = #{load19},</if>
+            <if test="load20 != null">load20 = #{load20},</if>
+            <if test="load22 != null">load22 = #{load22},</if>
+            <if test="load23 != null">load23 = #{load23},</if>
+            <if test="load24 != null">load24 = #{load24},</if>
+            <if test="load25 != null">load25 = #{load25},</if>
+            <if test="load26 != null">load26 = #{load26},</if>
+            <if test="load27 != null">load27 = #{load27},</if>
+            <if test="load28 != null">load28 = #{load28},</if>
+            <if test="load30 != null">load30 = #{load30},</if>
+            <if test="load38 != null">load38 = #{load38},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteModuleLoadById" parameterType="Integer">
+        delete from module_load where id = #{id}
+    </delete>
+
+    <delete id="deleteModuleLoadByIds" parameterType="String">
+        delete from module_load where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

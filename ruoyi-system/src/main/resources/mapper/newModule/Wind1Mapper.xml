@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.newModule.mapper.Wind1Mapper">
+    
+    <resultMap type="Wind1" id="Wind1Result">
+        <result property="id"    column="id"    />
+        <result property="number"    column="number"    />
+    </resultMap>
+
+    <sql id="selectWind1Vo">
+        select id, number from wind_1
+    </sql>
+
+    <select id="selectWind1List" parameterType="Wind1" resultMap="Wind1Result">
+        <include refid="selectWind1Vo"/>
+        <where>  
+            <if test="number != null "> and number = #{number}</if>
+        </where>
+    </select>
+    
+    <select id="selectWind1ById" parameterType="Integer" resultMap="Wind1Result">
+        <include refid="selectWind1Vo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertWind1" parameterType="Wind1">
+        insert into wind_1
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="id != null">id,</if>
+            <if test="number != null">number,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="id != null">#{id},</if>
+            <if test="number != null">#{number},</if>
+         </trim>
+    </insert>
+
+    <update id="updateWind1" parameterType="Wind1">
+        update wind_1
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="number != null">number = #{number},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteWind1ById" parameterType="Integer">
+        delete from wind_1 where id = #{id}
+    </delete>
+
+    <delete id="deleteWind1ByIds" parameterType="String">
+        delete from wind_1 where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>
